@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "projects": [
+    "LizardCam",
+    "3D printing",
+    "Pharos lighting"
+  ],
+  "items": [
+    {
+      "id": "dfr1154",
+      "project": "LizardCam",
+      "name": "DFRobot DFR1154 940 nm ESP32-S3",
+      "target": 22,
+      "basis": "unit"
+    },
+    {
+      "id": "night-vision-alt",
+      "project": "LizardCam",
+      "name": "Alternative programmable 940 nm cameras",
+      "target": 20,
+      "basis": "unit"
+    },
+    {
+      "id": "mlx90640-55",
+      "project": "LizardCam",
+      "name": "MLX90640 55° thermal array",
+      "target": 30,
+      "basis": "unit"
+    },
+    {
+      "id": "mlx90640-110",
+      "project": "LizardCam",
+      "name": "MLX90640 110° thermal array",
+      "target": 30,
+      "basis": "unit"
+    },
+    {
+      "id": "mlx90641",
+      "project": "LizardCam",
+      "name": "MLX90641 thermal array",
+      "target": 20,
+      "basis": "unit"
+    },
+    {
+      "id": "amg8833",
+      "project": "LizardCam",
+      "name": "AMG8833 thermal array",
+      "target": null,
+      "basis": "unit"
+    },
+    {
+      "id": "thermal-alt",
+      "project": "LizardCam",
+      "name": "Alternative thermal imagers",
+      "target": 35,
+      "basis": "unit"
+    },
+    {
+      "id": "pla",
+      "project": "3D printing",
+      "name": "PLA filament — spooled",
+      "target": 10,
+      "basis": "kg"
+    },
+    {
+      "id": "pla-plus",
+      "project": "3D printing",
+      "name": "PLA+ filament — spooled",
+      "target": 10,
+      "basis": "kg"
+    },
+    {
+      "id": "petg",
+      "project": "3D printing",
+      "name": "PETG filament — spooled",
+      "target": 10,
+      "basis": "kg"
+    },
+    {
+      "id": "pla-refill",
+      "project": "3D printing",
+      "name": "PLA / PLA+ refills",
+      "target": 10,
+      "basis": "kg"
+    },
+    {
+      "id": "petg-refill",
+      "project": "3D printing",
+      "name": "PETG refills",
+      "target": 10,
+      "basis": "kg"
+    },
+    {
+      "id": "bulk-pla",
+      "project": "3D printing",
+      "name": "Bulk PLA / PLA+",
+      "target": 10,
+      "basis": "kg"
+    },
+    {
+      "id": "bulk-petg",
+      "project": "3D printing",
+      "name": "Bulk PETG",
+      "target": 10,
+      "basis": "kg"
+    }
+  ],
+  "observations": []
+}
