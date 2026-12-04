@@ -22,3 +22,6 @@ Total = subtotal + shipping + tax + fees; never fill unknown values with zero. R
 Append only actual observations, deduplicate exact repeated records, and use the current data.json blob SHA to update the default branch. On conflict refetch and merge, never overwrite history. The dashboard ranks fresh in-stock complete quotes (verified before estimated), one unit for electronics and delivered $/kg for filament. Item pages show all observed offers and history, including incomplete and unavailable quotes. Charts plot daily minima separately by quote confidence, with quantity and total/normalized selectors. No invented history.
 
 The first scheduled Scout ingestion and live Pages deployment must still be confirmed. A fresh repo intentionally starts with no price observations.
+
+## Product thumbnails
+Optional `thumbnail_url` on a catalog item or observation: public HTTPS URL of a representative product image (catalog) or exact listing image (observation). Verify the image corresponds to the SKU and can be accessed publicly; do not guess URLs, copy credentials or signed private URLs, or use misleading generic images. Omit if unavailable. The website prefers the offer image, then catalog image, then previously observed image, and finally a placeholder. External image hosts may block embedding.
