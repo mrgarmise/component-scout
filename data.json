@@ -2,6 +2,7 @@
   "version": 1,
   "projects": [
     "LizardCam",
+    "Reusable camera hardware",
     "3D printing",
     "Pharos lighting"
   ],
@@ -103,6 +104,61 @@
       "name": "Bulk PETG",
       "target": 10,
       "basis": "kg"
+    },
+    {
+      "id": "waveshare-thermal-45",
+      "project": "LizardCam",
+      "name": "Waveshare ESP32-S3 Thermal Camera — 80×62, 45°",
+      "target": 50,
+      "basis": "unit",
+      "reference_url": "https://www.waveshare.com/thermal-45-camera-esp32-module.htm"
+    },
+    {
+      "id": "waveshare-thermal-90",
+      "project": "LizardCam",
+      "name": "Waveshare ESP32-S3 Thermal Camera — 80×62, 90°",
+      "target": 50,
+      "basis": "unit",
+      "reference_url": "https://www.waveshare.com/thermal-45-camera-esp32-module.htm"
+    },
+    {
+      "id": "esp32-noir-kit",
+      "project": "LizardCam",
+      "name": "ESP32 NoIR camera + 940 nm illuminator kit",
+      "target": 16,
+      "basis": "unit"
+    },
+    {
+      "id": "esp32-cam-five-pack",
+      "project": "Reusable camera hardware",
+      "name": "ESP32-CAM OV2640 + USB programmer — five complete kits",
+      "target": 20,
+      "basis": "unit",
+      "reference_url": "https://www.neweggbusiness.com/p/9B-3C6-02X3-008B1"
+    },
+    {
+      "id": "esp32-s3-2mp",
+      "project": "Reusable camera hardware",
+      "name": "ESP32-S3 N16R8 camera kit — 2 MP",
+      "target": 7,
+      "basis": "unit",
+      "reference_url": "https://www.aliexpress.com/item/1005007652717681.html"
+    },
+    {
+      "id": "esp32-s3-5mp",
+      "project": "Reusable camera hardware",
+      "name": "ESP32-S3 camera kit — OV5640 5 MP",
+      "target": 10,
+      "basis": "unit",
+      "reference_url": "https://www.waveshare.com/product/esp32-s3-cam-ov5640.htm"
+    },
+    {
+      "id": "esp32-s3-poe-cam",
+      "project": "Reusable camera hardware",
+      "name": "ESP32-S3 Ethernet + PoE + camera complete kit",
+      "target": 15,
+      "basis": "unit",
+      "reference_url": "https://www.waveshare.com/esp32-s3-eth.htm"
     }
   ],
   "observations": [
