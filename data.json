@@ -131,9 +131,9 @@
     {
       "id": "esp32-cam-five-pack",
       "project": "Reusable camera hardware",
-      "name": "ESP32-CAM OV2640 + USB programmer — five complete kits",
-      "target": 20,
-      "basis": "unit",
+      "name": "ESP32-CAM OV2640 + USB programmer — any quantity",
+      "target": 4,
+      "basis": "camera",
       "reference_url": "https://www.neweggbusiness.com/p/9B-3C6-02X3-008B1"
     },
     {
@@ -141,7 +141,7 @@
       "project": "Reusable camera hardware",
       "name": "ESP32-S3 N16R8 camera kit — 2 MP",
       "target": 7,
-      "basis": "unit",
+      "basis": "camera",
       "reference_url": "https://www.aliexpress.com/item/1005007652717681.html"
     },
     {
@@ -149,7 +149,7 @@
       "project": "Reusable camera hardware",
       "name": "ESP32-S3 camera kit — OV5640 5 MP",
       "target": 10,
-      "basis": "unit",
+      "basis": "camera",
       "reference_url": "https://www.waveshare.com/product/esp32-s3-cam-ov5640.htm"
     },
     {
@@ -157,7 +157,7 @@
       "project": "Reusable camera hardware",
       "name": "ESP32-S3 Ethernet + PoE + camera complete kit",
       "target": 15,
-      "basis": "unit",
+      "basis": "camera",
       "reference_url": "https://www.waveshare.com/esp32-s3-eth.htm"
     }
   ],
