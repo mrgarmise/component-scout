@@ -159,6 +159,30 @@
       "target": 15,
       "basis": "camera",
       "reference_url": "https://www.waveshare.com/esp32-s3-eth.htm"
+    },
+    {
+      "id": "compact-local-wifi-camera",
+      "project": "Reusable camera hardware",
+      "name": "Compact finished Wi-Fi camera — local RTSP / ONVIF",
+      "target": 15,
+      "basis": "camera",
+      "reference_url": "https://www.tp-link.com/us/home-networking/cloud-camera/tapo-c120/"
+    },
+    {
+      "id": "compact-open-firmware-camera",
+      "project": "Reusable camera hardware",
+      "name": "Compact finished Wi-Fi camera — proven open firmware",
+      "target": 15,
+      "basis": "camera",
+      "reference_url": "https://thingino.com/cameras"
+    },
+    {
+      "id": "compact-940-local-camera",
+      "project": "LizardCam",
+      "name": "Compact finished local-access camera — 940 nm night vision",
+      "target": 15,
+      "basis": "camera",
+      "reference_url": "https://www.tp-link.com/us/home-networking/cloud-camera/tapo-c120/"
     }
   ],
   "observations": [
