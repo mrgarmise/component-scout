@@ -1,7 +1,7 @@
 (async function scoutRunner(tools,command,input={},privateTokens=[]){
 
-const repo="mrgarmise/component-scout", ref="a28feb4740a41d7206d4785c6765d2c9c637d6a2";
-const engineSha="9d4f07b5d4de4f836e74c92903d13517fd95a27d",policySha="d0ac0b8313ce5e5940108b5f080d171cc979a6a3";
+const repo="mrgarmise/component-scout", ref="33cfdf3e3091ecdac948f37d6ad6233c30a5071f";
+const engineSha="4168decc30c5e344f18a5fcb29f785044b462291",policySha="a64796b31cf29df3e58f8e8990f9dd09e55267ff";
 async function get(path,ref){const x=await tools.mcp__GitHub__fetch_file({repository_full_name:repo,path,ref});if(!x?.result?.content||!x.result.sha)throw Error("GitHub read failed for "+path);return x.result}
 const eng=await get("scout-engine.js",ref);if(eng.sha!==engineSha)throw Error("Pinned engine integrity mismatch");const engine=eval(eng.content);
 const pol=await get("scout-policy.json",ref);if(pol.sha!==policySha)throw Error("Pinned policy integrity mismatch");const policy=JSON.parse(pol.content);
