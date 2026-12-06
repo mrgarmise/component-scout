@@ -1,5 +1,5 @@
 (async function scoutRunner(tools,command,input={},privateTokens=[]){
-"use strict";
+
 const repo="mrgarmise/component-scout", ref="626251bce6bd81986d44fcad7a5ef41e2d1755cd";
 const engineSha="835453a36f76092fb410bb7d12adf3a1893697b9",policySha="d0ac0b8313ce5e5940108b5f080d171cc979a6a3";
 async function get(path,ref){const x=await tools.mcp__GitHub__fetch_file({repository_full_name:repo,path,ref});if(!x?.result?.content||!x.result.sha)throw Error("GitHub read failed for "+path);return x.result}
