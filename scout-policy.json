@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "workflow": [
+    "preflight",
+    "research tracking and discovery",
+    "validate",
+    "publish",
+    "readback",
+    "report"
+  ],
+  "global": {
+    "currency": "USD",
+    "freshHours": 48,
+    "consumerOnly": true,
+    "unknownCosts": null,
+    "allowPurchase": false,
+    "allowAccountCreation": false,
+    "allowSignedInCartChanges": false,
+    "allowPrivateDataPublication": false,
+    "shippingSequence": [
+      "listing",
+      "published policy",
+      "public estimator",
+      "anonymous nonbinding cart"
+    ],
+    "evidence": [
+      "direct_listing",
+      "public_estimator",
+      "anonymous_cart",
+      "indexed_listing"
+    ],
+    "rules": [
+      "Revisit exact product URLs and quantities in tracking tasks. Search discovery tasks using store-specific search and synonyms; check catalog reference URLs and relevant specialists too.",
+      "Use current exact variant, stock, delivery, quantity, source and advertised subtotal; do not treat cached stock as current or redate old observations. Document evidence and assumptions; unknown mandatory costs remain null.",
+      "Use only eligible consumer prices; business, wholesale, paid-member, education, tax-exempt and conditional newcomer prices are separate leads, not observations unless eligibility is confirmed. No bypassing restrictions.",
+      "Use confirmed public SKU images when available. Never use credentials, private cart links or personal delivery details in public records.",
+      "All costs apply to the entire order; report total and normalized per camera or kg; quantity means complete camera count for camera-basis items. Use current destination tax rules privately; estimates must be labeled. No speculative Pharos buying.",
+      "Each task records actual item scope, store, method, status, quote attempts and notes. Checked means all scoped items were investigated, not that a deal was found. If access or time runs out, submit useful partial results and explicit blockers."
+    ]
+  },
+  "categories": {
+    "filament": [
+      "1.75 mm PLA/PLA+ and PETG for Bambu A1 mini and AMS lite; distinguish spools, refills and bulk. Verify net weight, spool compatibility, actual color/variant and bundle conditions."
+    ],
+    "electronics": [
+      "Confirm exact sensor, variant, programming support, PSRAM when relevant, required extras, local streaming and eligible consumer purchase. True thermal arrays only; distinguish bare sensors from integrated boards."
+    ],
+    "marketplaces": [
+      "Verify exact variant, seller credibility, minimum quantity, conditional discounts, shipping and delivery; no business-only prices."
+    ]
+  },
+  "itemRules": {
+    "dfr1154": [
+      "Compare one and two units separately; exact DFR1154 940 nm board."
+    ],
+    "night-vision-alt": [
+      "Programmable 940 nm; include NoIR/removable IR-cut with separate 940 nm illuminator; confirm wavelength, camera sensor, Wi-Fi and required extras."
+    ],
+    "mlx90640-55": [
+      "32×24, 55° breakout"
+    ],
+    "mlx90640-110": [
+      "32×24, 110° breakout"
+    ],
+    "mlx90641": [
+      "16×12 breakout"
+    ],
+    "amg8833": [
+      "8×8 low-priority comparison"
+    ],
+    "thermal-alt": [
+      "Comparable true thermal arrays; no single-point thermometers"
+    ],
+    "waveshare-thermal-45": [
+      "80×62 ESP32-S3 integrated thermal module, 45°; noteworthy <=$75 delivered"
+    ],
+    "waveshare-thermal-90": [
+      "80×62 ESP32-S3 integrated thermal module, 90°; noteworthy <=$75 delivered"
+    ],
+    "esp32-noir-kit": [
+      "Complete NoIR plus verified 940 nm illumination, driver and needed extras; not 850 nm or unknown wavelength"
+    ],
+    "esp32-cam-five-pack": [
+      "Complete OV2640 ESP32-CAM board plus USB programmer per kit; search 1,2,3,4,5,10 and other useful pack counts, including multiple singles. Compare delivered $4/camera regardless of quantity. Newegg Business reference discovery only."
+    ],
+    "esp32-s3-2mp": [
+      "Complete N16R8 2MP kit; confirm PSRAM, sensor and programming hardware"
+    ],
+    "esp32-s3-5mp": [
+      "Complete OV5640 5MP kit; confirm PSRAM and programming hardware"
+    ],
+    "esp32-s3-poe-cam": [
+      "Actual PoE, Ethernet board and camera complete; noteworthy <=$25 delivered"
+    ],
+    "compact-local-wifi-camera": [
+      "Complete camera with native RTSP/ONVIF; verify exact model/revision, dimensions, resolution, power, Wi-Fi, local protocol, app/account/internet dependence, mandatory vs optional subscription, required extras. $10 delivered exceptional."
+    ],
+    "compact-open-firmware-camera": [
+      "Exact device/revision support from Thingino or OpenIPC, verify chipset and prerequisites, dimensions, power, resolution, Wi-Fi, local protocols, extras, account/internet and subscription constraints; unknown models discovery leads only; $10 exceptional."
+    ],
+    "compact-940-local-camera": [
+      "Controllable verified 940 nm, local video, close observation, IR disable option, focus distance and heat; no animal-safety guarantees; verify exact model/revision, dimensions, power, resolution, Wi-Fi, accounts, internet and subscription; $10 exceptional. Unknown generic compact cameras are leads only. Avoid duplicate alerts across categories."
+    ]
+  },
+  "referenceOnly": [
+    "XIAO ESP32-S3 Sense already purchased"
+  ],
+  "additionalDiscovery": [
+    "general web searches for substitutes and new suppliers",
+    "manufacturer and specialist stores beyond initial matrix",
+    "community documentation and teardown evidence",
+    "Slickdeals and Reddit for relevant deals"
+  ],
+  "report": [
+    "run outcome",
+    "stage statuses and actual errors with secrets redacted",
+    "counts and coverage",
+    "best eligible delivered quote per item and advertised fallback",
+    "one and two cameras separately",
+    "filament total and per kg",
+    "exceptional new deals and restocks",
+    "unattempted tasks and reason",
+    "commit and independent verification status"
+  ]
+}
