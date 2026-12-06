@@ -1,7 +1,7 @@
 (async function scoutRunner(tools,command,input={},privateTokens=[]){
 
-const repo="mrgarmise/component-scout", ref="626251bce6bd81986d44fcad7a5ef41e2d1755cd";
-const engineSha="835453a36f76092fb410bb7d12adf3a1893697b9",policySha="d0ac0b8313ce5e5940108b5f080d171cc979a6a3";
+const repo="mrgarmise/component-scout", ref="a28feb4740a41d7206d4785c6765d2c9c637d6a2";
+const engineSha="9d4f07b5d4de4f836e74c92903d13517fd95a27d",policySha="d0ac0b8313ce5e5940108b5f080d171cc979a6a3";
 async function get(path,ref){const x=await tools.mcp__GitHub__fetch_file({repository_full_name:repo,path,ref});if(!x?.result?.content||!x.result.sha)throw Error("GitHub read failed for "+path);return x.result}
 const eng=await get("scout-engine.js",ref);if(eng.sha!==engineSha)throw Error("Pinned engine integrity mismatch");const engine=eval(eng.content);
 const pol=await get("scout-policy.json",ref);if(pol.sha!==policySha)throw Error("Pinned policy integrity mismatch");const policy=JSON.parse(pol.content);
@@ -10,11 +10,11 @@ if(command==="preflight"){const readme=await get("README.md","main");if(!readme.
 if(command==="publish"||command==="dry_run"){
 const {plan,sources,observations,phase,notes}=input;if(!plan?.tasks||!plan.run_id||!plan.base_sha)throw Error("Preflight plan required");
 const batch={run_id:plan.run_id,checked_at:new Date().toISOString(),tasks:plan.tasks,sources:sources||[],observations:observations||[],phase,notes};
-if(command==="dry_run"){const {data}=await io.read();const p=engine.prepare(data,batch.tasks,batch,Date.now(),privateTokens);return{outcome:p.outcome,accepted:p.rows.length,rejected:p.rejected,coverage:p.run.sources.reduce((a,s)=>(a[s.status]=(a[s.status]||0)+1,a),{}),published:false}}
+if(command==="dry_run"){const {data}=await io.read();const p=engine.prepare(data,batch.tasks,batch,Date.now(),privateTokens);return{outcome:p.outcome,accepted:p.rows.length,rejected:p.rejected,coverage:p.run.sources.reduce((a,s)=>(a[s.status]=(a[s.status]||0)+1,a),{}),item_coverage:p.run.item_coverage.map(({item_id,status,counts,planned})=>({item_id,status,counts,planned})),published:false}}
 const result=await engine.publish(io,batch,{privateTokens});if(!result.verified)return result;
 const {data}=await io.read();const items=engine.catalog(data);const rows=result.rows;const best=[];
 for(const id of new Set(rows.map(r=>r.item_id))){const item=items.get(id),offers=rows.filter(r=>r.item_id===id),total=o=>["subtotal","shipping","tax","fees"].every(k=>typeof o[k]==="number")?o.subtotal+o.shipping+o.tax+o.fees:null,norm=o=>total(o)/(item.basis==="kg"?o.kg:o.quantity);const eligible=offers.filter(o=>o.stock==="in_stock"&&o.quote_status!=="incomplete"&&total(o)!==null&&(item.basis!=="unit"||o.quantity===1));eligible.sort((a,b)=>(a.quote_status==="verified"?0:1)-(b.quote_status==="verified"?0:1)||norm(a)-norm(b));const fallback=offers.filter(o=>o.subtotal!==null).sort((a,b)=>(a.stock==="in_stock"?0:1)-(b.stock==="in_stock"?0:1)||a.subtotal/(item.basis==="kg"?a.kg:a.quantity)-b.subtotal/(item.basis==="kg"?b.kg:b.quantity))[0];const chosen=eligible[0]||fallback;if(chosen)best.push({id,target:item.target,basis:item.basis,seller:chosen.seller,url:chosen.url,quantity:chosen.quantity,kg:chosen.kg,subtotal:chosen.subtotal,shipping:chosen.shipping,tax:chosen.tax,fees:chosen.fees,total:total(chosen),normalized:eligible.length?norm(chosen):null,quote_status:chosen.quote_status,stock:chosen.stock,at_target:eligible.length>0&&item.target!==null&&norm(chosen)<=item.target})}
-return{outcome:result.outcome,verified:true,commit:result.commit,stages:result.stages,accepted:rows.length,rejected:result.rejected,coverage:result.run.sources.reduce((a,s)=>(a[s.status]=(a[s.status]||0)+1,a),{}),missing:result.run.sources.filter(s=>s.status!=="checked").map(s=>({task_id:s.task_id,store:s.store,status:s.status,notes:s.notes})),best,observations_after:data.observations.length}
+return{outcome:result.outcome,verified:true,commit:result.commit,stages:result.stages,accepted:rows.length,rejected:result.rejected,coverage:result.run.sources.reduce((a,s)=>(a[s.status]=(a[s.status]||0)+1,a),{}),missing:result.run.sources.filter(s=>s.status!=="checked").map(s=>({task_id:s.task_id,store:s.store,status:s.status,notes:s.notes})),item_coverage:result.run.item_coverage.map(({item_id,status,counts,planned})=>({item_id,status,counts,planned})),best,observations_after:data.observations.length}
 }
 throw Error("Unknown Scout command");
 })
