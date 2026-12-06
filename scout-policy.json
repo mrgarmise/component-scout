@@ -121,5 +121,17 @@
     "exceptional new deals and restocks",
     "unattempted tasks and reason",
     "commit and independent verification status"
-  ]
+  ],
+  "execution": {
+    "strategy": "breadth-first rounds in generated priority order; resume unattempted and oldest-attempted item/vendor pairs on subsequent runs",
+    "rules": [
+      "Use priority_order and the ordered item_ids; no assignment is deleted. Oldest or never-attempted pairs lead, with missing price history breaking ties. Do not let a difficult item monopolize a run.",
+      "First pass: attempt at most one item per vendor task, then rotate to other vendors and products. Among equally prioritized items, prefer one not yet attempted in this run. Continue round-robin until the plan is exhausted or the runtime budget requires final publishing. Tracking tasks may be handled alongside discovery; do not finish every tracking task before discovery.",
+      "For each vendor/item use at most one primary lookup and one materially different fallback search or alternate public listing if necessary. If price cannot be verified, record a specific outcome and proceed. This is a bounded research effort, not a guarantee of wall-clock timeout.",
+      "For a vendor-wide access restriction or repeated service failure, stop further requests to that vendor for this run. Mark actually attempted items blocked, leave the remaining items unattempted, and state the vendor-wide reason in source notes. Never bypass restrictions. Do not declare unsearched items not_found.",
+      "If a manufacturer listing is unavailable, use exact model/SKU searches across alternative vendors in their scheduled turns. If a price is advertised but delivered costs are inaccessible, record the advertised subtotal with unknown costs null and continue.",
+      "Publish a first checkpoint as soon as useful research outcomes exist, even if no price was found. Make additional cumulative checkpoints after each breadth-first pass or approximately five completed assignments; preserve time for final publication and readback. Do not wait for full catalog completion to save results.",
+      "If the runtime stops providing useful research capacity, submit the accumulated evidence immediately, mark unfinished tasks, and report the limitation. The next run derives priority from actual recorded attempts, including blocked attempts, rather than treating failed searches as successes."
+    ]
+  }
 }
