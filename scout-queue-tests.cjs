@@ -1,0 +1,18 @@
+"use strict";
+const assert=require("node:assert/strict"),fs=require("node:fs"),path=require("node:path");
+const q=eval(fs.readFileSync(path.join(__dirname,"scout-queue.js"),"utf8"));
+const plan={run_id:"fixture",base_sha:"fixture",tasks:[{task_id:"task-001",item_ids:["a","b"],store:"fixture",kind:"discovery"}]};
+const state=q.start(plan);
+const [a,b]=q.pending(state);
+const evidence=outcome=>({outcome,notes:"Fixture",method:"Fixture",quote_attempts:0,observations:[]});
+q.record(state,a,evidence("blocked"));
+q.record(state,b,evidence("not_found"));
+const resumed=JSON.parse(JSON.stringify(state));
+q.reopen(resumed,a,"Test a distinct permitted route");
+assert.equal(resumed.superseded[0].result.outcome,"blocked");
+assert.deepEqual(q.pending(JSON.parse(JSON.stringify(resumed))).map(x=>x.key),[a.key]);
+assert.throws(()=>q.reopen(resumed,b,"Not retriable"),/no retriable/);
+q.record(resumed,a,evidence("not_found"));
+assert.deepEqual(q.pending(resumed),[]);
+assert.equal(q.status(resumed).mission,"publication_pending");
+console.log("PASS: targeted retry, immutable previous evidence, restart, and completion gate");

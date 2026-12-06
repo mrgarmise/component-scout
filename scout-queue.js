@@ -27,6 +27,14 @@ function record(s,a,r){
  for(const o of r.observations)assert(o.task_id===a.task_id&&o.item_id===a.item_id&&typeof o.subtotal==="number","Observation does not match assignment");
  s.results[a.key]=clone(r);s.dirty=true;return s;
 }
+function reopen(s,a,reason){
+ const previous=s.results[a?.key];
+ assert(previous&&typeof reason==="string"&&reason.trim(),"Retry requires a saved result and reason");
+ const rejected=s.publication?.rejected?.length>0;
+ assert(rejected||["blocked","searched_uncertain","found_no_price"].includes(previous.outcome),"Already-accounted assignment has no retriable evidence");
+ (s.superseded??=[]).push({key:a.key,reason:reason.trim(),at:new Date().toISOString(),result:clone(previous)});
+ delete s.results[a.key];s.dirty=true;return s;
+}
 function submission(s,phase){
  const sources=[],observations=[];
  for(const t of s.plan.tasks){
@@ -66,5 +74,5 @@ async function drain(s,io,{checkpointEvery=5,shouldStop=()=>false}={}){
  if(s.dirty||!pending(s).length&&s.publication?.phase!=="final")await checkpoint(s,io,pending(s).length?"checkpoint":"final");
  return status(s);
 }
-return {start,pending,status,record,submission,checkpoint,drain};
+return {start,pending,status,record,reopen,submission,checkpoint,drain};
 })()
