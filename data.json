@@ -694,6 +694,124 @@
       "notes": "Direct product listing retrieved today: SKU and 1–9 unit price confirmed; Add to Cart displayed, stock count not established. Shipping, tax and fees unknown; no checkout. Bounded deterministic engine integration test.",
       "consumer_eligible": true,
       "evidence_method": "direct_listing"
+    },
+    {
+      "task_id": "task-038",
+      "item_id": "waveshare-thermal-45",
+      "seller": "ABRA Electronics",
+      "variant": "WAVE-30136 ESP32-S3 80x62 45 degree module",
+      "url": "https://abra-electronics.com/sensors/sensors-temperature-en/wave-30136-esp32-s3-ir-thermal-imaging-camera-module-type-c-port-8062-pixels-45-fov.html",
+      "quantity": 1,
+      "kg": null,
+      "subtotal": 169.75,
+      "shipping": null,
+      "tax": null,
+      "fees": null,
+      "stock": "unknown",
+      "quote_status": "incomplete",
+      "delivery": null,
+      "notes": "Retailer advertises in stock, USD price; destination availability unverified. USB-C module; lithium battery optional and not included; shipping, import fees and tax unknown. Product page retrieved during run.",
+      "checked_at": "2026-12-06T02:54:03.271Z",
+      "consumer_eligible": true,
+      "evidence_method": "direct_listing",
+      "cost_evidence": {
+        "subtotal": {
+          "status": "confirmed",
+          "basis": "Advertised product-page price for selected variant, retrieved during this run",
+          "source_url": "https://abra-electronics.com/sensors/sensors-temperature-en/wave-30136-esp32-s3-ir-thermal-imaging-camera-module-type-c-port-8062-pixels-45-fov.html"
+        },
+        "shipping": {
+          "status": "unknown",
+          "basis": "No applicable destination shipping quote established"
+        },
+        "tax": {
+          "status": "unknown",
+          "basis": "No applicable destination tax quote established"
+        },
+        "fees": {
+          "status": "unknown",
+          "basis": "Checkout charges not independently established"
+        }
+      }
+    },
+    {
+      "task_id": "task-038",
+      "item_id": "waveshare-thermal-90",
+      "seller": "ABRA Electronics",
+      "variant": "WAVE-30139 ESP32-S3 80x62 90 degree module",
+      "url": "https://abra-electronics.com/sensors/sensors-temperature-en/wave-30139-esp32-s3-ir-thermal-imaging-camera-module-type-c-port-8062-pixels-90-fov.html",
+      "quantity": 1,
+      "kg": null,
+      "subtotal": 169.75,
+      "shipping": null,
+      "tax": null,
+      "fees": null,
+      "stock": "unknown",
+      "quote_status": "incomplete",
+      "delivery": null,
+      "notes": "Retailer advertises in stock, USD price; destination availability unverified. USB-C module; lithium battery optional and not included; shipping, import fees and tax unknown. Product page retrieved during run.",
+      "checked_at": "2026-12-06T02:54:03.271Z",
+      "consumer_eligible": true,
+      "evidence_method": "direct_listing",
+      "cost_evidence": {
+        "subtotal": {
+          "status": "confirmed",
+          "basis": "Advertised product-page price for selected variant, retrieved during this run",
+          "source_url": "https://abra-electronics.com/sensors/sensors-temperature-en/wave-30139-esp32-s3-ir-thermal-imaging-camera-module-type-c-port-8062-pixels-90-fov.html"
+        },
+        "shipping": {
+          "status": "unknown",
+          "basis": "No applicable destination shipping quote established"
+        },
+        "tax": {
+          "status": "unknown",
+          "basis": "No applicable destination tax quote established"
+        },
+        "fees": {
+          "status": "unknown",
+          "basis": "Checkout charges not independently established"
+        }
+      }
+    },
+    {
+      "task_id": "task-045",
+      "item_id": "bulk-petg",
+      "seller": "ELEGOO",
+      "variant": "Rapid PETG White 10 kg (10 spooled kg)",
+      "url": "https://us.elegoo.com/collections/10kg-filament-bundles/products/rapid-petg-filament-white-10-kg",
+      "quantity": 10,
+      "kg": 10,
+      "subtotal": 89.99,
+      "shipping": 0,
+      "tax": null,
+      "fees": null,
+      "stock": "unknown",
+      "quote_status": "incomplete",
+      "delivery": null,
+      "notes": "Headline and purchase area show 89.99 USD, also corroborated by current manufacturer collection; variant selector shows 109.99 USD, so confirm at checkout. Add to Cart shown but actual stock not independently verified. Standard contiguous-US shipping policy free for orders of 50 USD or more; tax and fees unknown. Cardboard spool may need AMS adapter.",
+      "checked_at": "2026-12-06T02:54:03.271Z",
+      "consumer_eligible": true,
+      "evidence_method": "direct_listing",
+      "cost_evidence": {
+        "subtotal": {
+          "status": "confirmed",
+          "basis": "Advertised product-page price for selected variant, retrieved during this run",
+          "source_url": "https://us.elegoo.com/collections/10kg-filament-bundles/products/rapid-petg-filament-white-10-kg"
+        },
+        "shipping": {
+          "status": "estimated",
+          "basis": "Published standard contiguous-US shipping policy for orders of 50 USD or more; estimate, not checkout verification.",
+          "source_url": "https://us.elegoo.com/collections/10kg-filament-bundles/products/rapid-petg-filament-white-10-kg"
+        },
+        "tax": {
+          "status": "unknown",
+          "basis": "No applicable destination tax quote established"
+        },
+        "fees": {
+          "status": "unknown",
+          "basis": "Checkout charges not independently established"
+        }
+      }
     }
   ],
   "research_runs": [
@@ -1510,6 +1628,3362 @@
           "offers_recorded": 0,
           "quote_attempts": 0,
           "notes": "No coverage submitted for this task"
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "checked_at": "2026-12-06T02:54:05.241Z",
+      "run_id": "scout-2026-12-06T02:52:23.793Z",
+      "phase": "checkpoint",
+      "outcome": "partial",
+      "notes": "Mission partial; 3 accepted observations; 0 rejected records. Manual run, early checkpoint; actual retailer research and alternative supplier search. No checkout or purchase.",
+      "sources": [
+        {
+          "task_id": "task-024",
+          "store": "Amazon",
+          "scope": "compact-940-local-camera",
+          "item_ids": [
+            "compact-940-local-camera"
+          ],
+          "item_results": [
+            {
+              "item_id": "compact-940-local-camera",
+              "outcome": "blocked",
+              "notes": "Amazon domain denied automated access via robots.txt"
+            }
+          ],
+          "status": "blocked",
+          "method": "public web search",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "Vendor-wide access restriction; remaining products not attempted"
+        },
+        {
+          "task_id": "task-025",
+          "store": "AliExpress",
+          "scope": "esp32-s3-2mp",
+          "item_ids": [
+            "esp32-s3-2mp"
+          ],
+          "item_results": [
+            {
+              "item_id": "esp32-s3-2mp",
+              "outcome": "searched_uncertain",
+              "notes": "Site-restricted query returned no usable exact listing; availability not established"
+            }
+          ],
+          "status": "partial",
+          "method": "site-restricted search",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "No qualifying listing confirmed from this query"
+        },
+        {
+          "task_id": "task-026",
+          "store": "eBay",
+          "scope": "esp32-cam-five-pack",
+          "item_ids": [
+            "esp32-cam-five-pack"
+          ],
+          "item_results": [
+            {
+              "item_id": "esp32-cam-five-pack",
+              "outcome": "found_no_price",
+              "notes": "Exact two-kit listing with programmer showed 16.30 USD and 5.75 USD shipping in an older indexed snapshot with expired November delivery dates; not fresh enough to publish"
+            }
+          ],
+          "status": "partial",
+          "method": "site search and product page",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "Deferred stale snapshot; no current quote established"
+        },
+        {
+          "task_id": "task-028",
+          "store": "Walmart",
+          "scope": "compact-local-wifi-camera, compact-940-local-camera, esp32-cam-five-pack",
+          "item_ids": [
+            "compact-local-wifi-camera",
+            "compact-940-local-camera",
+            "esp32-cam-five-pack"
+          ],
+          "item_results": [
+            {
+              "item_id": "compact-local-wifi-camera",
+              "outcome": "found_no_price",
+              "notes": "C120 listing showed 50.79 USD but out of stock; no current purchasable offer established"
+            },
+            {
+              "item_id": "compact-940-local-camera",
+              "outcome": "searched_uncertain",
+              "notes": "C120 manufacturer lists selectable 940 nm mode; close-focus and revision not established"
+            },
+            {
+              "item_id": "esp32-cam-five-pack",
+              "outcome": "found_no_price",
+              "notes": "Exact two-kit listing found but current price and stock not verified"
+            }
+          ],
+          "status": "partial",
+          "method": "site search and product page",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "Walmart listing and manufacturer specifications reviewed; no publishable new offer"
+        },
+        {
+          "task_id": "task-029",
+          "store": "Newegg",
+          "scope": "esp32-cam-five-pack, waveshare-thermal-90",
+          "item_ids": [
+            "esp32-cam-five-pack",
+            "waveshare-thermal-90"
+          ],
+          "item_results": [
+            {
+              "item_id": "esp32-cam-five-pack",
+              "outcome": "found_no_price",
+              "notes": "Two public Newegg five-kit pages identified; one explicitly lists five boards, five cameras and five USB serial boards; price not exposed"
+            },
+            {
+              "item_id": "waveshare-thermal-90",
+              "outcome": "searched_uncertain",
+              "notes": "Matching 90-degree Newegg search result found, no current price verified"
+            }
+          ],
+          "status": "partial",
+          "method": "site search and product page",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "No confirmed eligible price; marketplace seller review and stock not established"
+        },
+        {
+          "task_id": "task-038",
+          "store": "Waveshare",
+          "scope": "waveshare-thermal-45, waveshare-thermal-90",
+          "item_ids": [
+            "waveshare-thermal-45",
+            "waveshare-thermal-90"
+          ],
+          "item_results": [
+            {
+              "item_id": "waveshare-thermal-45",
+              "outcome": "price_found",
+              "notes": "Manufacturer page inaccessible; alternative ABRA exact SKU WAVE-30136 page shows USD 169.75 and in stock"
+            },
+            {
+              "item_id": "waveshare-thermal-90",
+              "outcome": "price_found",
+              "notes": "Manufacturer page inaccessible; alternative ABRA exact SKU WAVE-30139 page shows USD 169.75 and in stock"
+            }
+          ],
+          "status": "partial",
+          "method": "site search and product page",
+          "offers_recorded": 2,
+          "quote_attempts": 0,
+          "notes": "Waveshare direct listing failed; alternative supplier discovery through exact part search; observation seller is ABRA, not Waveshare. US shipping charges not verified."
+        },
+        {
+          "task_id": "task-045",
+          "store": "ELEGOO",
+          "scope": "bulk-petg",
+          "item_ids": [
+            "bulk-petg"
+          ],
+          "item_results": [
+            {
+              "item_id": "bulk-petg",
+              "outcome": "price_found",
+              "notes": "White Rapid PETG 10 kg product page headline and purchase area show USD 89.99; variant selector shows USD 109.99, so checkout confirmation is necessary"
+            }
+          ],
+          "status": "partial",
+          "method": "site search and product page",
+          "offers_recorded": 1,
+          "quote_attempts": 0,
+          "notes": "Manufacturer product page and published US shipping policy reviewed."
+        },
+        {
+          "task_id": "task-037",
+          "store": "DFRobot",
+          "scope": "dfr1154",
+          "item_ids": [
+            "dfr1154"
+          ],
+          "item_results": [
+            {
+              "item_id": "dfr1154",
+              "outcome": "found_no_price",
+              "notes": "Manufacturer product page identifies exact board and included speaker/cable; current price not exposed in retrieved text"
+            }
+          ],
+          "status": "partial",
+          "method": "site search and product page",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "No current confirmed manufacturer price."
+        },
+        {
+          "task_id": "task-027",
+          "store": "Temu",
+          "scope": "compact-940-local-camera, compact-local-wifi-camera, compact-open-firmware-camera, esp32-cam-five-pack, esp32-noir-kit, esp32-s3-2mp, esp32-s3-5mp, esp32-s3-poe-cam, night-vision-alt, waveshare-thermal-45, waveshare-thermal-90, amg8833, dfr1154, mlx90641, thermal-alt, mlx90640-110, mlx90640-55",
+          "item_ids": [],
+          "status": "not_attempted",
+          "method": "none",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "No coverage submitted for this task"
+        },
+        {
+          "task_id": "task-030",
+          "store": "Mouser",
+          "scope": "compact-940-local-camera, compact-local-wifi-camera, compact-open-firmware-camera, esp32-cam-five-pack, esp32-noir-kit, esp32-s3-2mp, esp32-s3-5mp, esp32-s3-poe-cam, night-vision-alt, waveshare-thermal-45, waveshare-thermal-90, amg8833, dfr1154, mlx90641, thermal-alt, mlx90640-110, mlx90640-55",
+          "item_ids": [],
+          "status": "not_attempted",
+          "method": "none",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "No coverage submitted for this task"
+        },
+        {
+          "task_id": "task-031",
+          "store": "DigiKey",
+          "scope": "compact-940-local-camera, compact-local-wifi-camera, compact-open-firmware-camera, esp32-cam-five-pack, esp32-noir-kit, esp32-s3-2mp, esp32-s3-5mp, esp32-s3-poe-cam, night-vision-alt, waveshare-thermal-45, waveshare-thermal-90, amg8833, dfr1154, mlx90641, thermal-alt, mlx90640-110, mlx90640-55",
+          "item_ids": [],
+          "status": "not_attempted",
+          "method": "none",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "No coverage submitted for this task"
+        },
+        {
+          "task_id": "task-032",
+          "store": "Newark",
+          "scope": "compact-940-local-camera, compact-local-wifi-camera, compact-open-firmware-camera, esp32-cam-five-pack, esp32-noir-kit, esp32-s3-2mp, esp32-s3-5mp, esp32-s3-poe-cam, night-vision-alt, waveshare-thermal-45, waveshare-thermal-90, amg8833, dfr1154, mlx90641, thermal-alt, mlx90640-110, mlx90640-55",
+          "item_ids": [],
+          "status": "not_attempted",
+          "method": "none",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "No coverage submitted for this task"
+        },
+        {
+          "task_id": "task-033",
+          "store": "LCSC",
+          "scope": "compact-940-local-camera, compact-local-wifi-camera, compact-open-firmware-camera, esp32-cam-five-pack, esp32-noir-kit, esp32-s3-2mp, esp32-s3-5mp, esp32-s3-poe-cam, night-vision-alt, waveshare-thermal-45, waveshare-thermal-90, amg8833, dfr1154, mlx90641, thermal-alt, mlx90640-110, mlx90640-55",
+          "item_ids": [],
+          "status": "not_attempted",
+          "method": "none",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "No coverage submitted for this task"
+        },
+        {
+          "task_id": "task-035",
+          "store": "SparkFun",
+          "scope": "compact-940-local-camera, compact-local-wifi-camera, compact-open-firmware-camera, esp32-cam-five-pack, esp32-noir-kit, esp32-s3-2mp, esp32-s3-5mp, esp32-s3-poe-cam, night-vision-alt, waveshare-thermal-45, waveshare-thermal-90, amg8833, dfr1154, mlx90641, thermal-alt, mlx90640-110, mlx90640-55",
+          "item_ids": [],
+          "status": "not_attempted",
+          "method": "none",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "No coverage submitted for this task"
+        },
+        {
+          "task_id": "task-036",
+          "store": "Seeed Studio",
+          "scope": "compact-940-local-camera, compact-local-wifi-camera, compact-open-firmware-camera, esp32-cam-five-pack, esp32-noir-kit, esp32-s3-2mp, esp32-s3-5mp, esp32-s3-poe-cam, night-vision-alt, waveshare-thermal-45, waveshare-thermal-90, amg8833, dfr1154, mlx90641, thermal-alt, mlx90640-110, mlx90640-55",
+          "item_ids": [],
+          "status": "not_attempted",
+          "method": "none",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "No coverage submitted for this task"
+        },
+        {
+          "task_id": "task-039",
+          "store": "RobotShop",
+          "scope": "compact-940-local-camera, compact-local-wifi-camera, compact-open-firmware-camera, esp32-cam-five-pack, esp32-noir-kit, esp32-s3-2mp, esp32-s3-5mp, esp32-s3-poe-cam, night-vision-alt, waveshare-thermal-45, waveshare-thermal-90, amg8833, dfr1154, mlx90641, thermal-alt, mlx90640-110, mlx90640-55",
+          "item_ids": [],
+          "status": "not_attempted",
+          "method": "none",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "No coverage submitted for this task"
+        },
+        {
+          "task_id": "task-034",
+          "store": "Adafruit",
+          "scope": "compact-940-local-camera, compact-local-wifi-camera, compact-open-firmware-camera, esp32-cam-five-pack, esp32-noir-kit, esp32-s3-2mp, esp32-s3-5mp, esp32-s3-poe-cam, night-vision-alt, waveshare-thermal-45, waveshare-thermal-90, amg8833, dfr1154, mlx90641, thermal-alt, mlx90640-110, mlx90640-55",
+          "item_ids": [],
+          "status": "not_attempted",
+          "method": "none",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "No coverage submitted for this task"
+        },
+        {
+          "task_id": "task-040",
+          "store": "Amazon",
+          "scope": "bulk-petg, bulk-pla, petg, petg-refill, pla, pla-plus, pla-refill",
+          "item_ids": [],
+          "status": "not_attempted",
+          "method": "none",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "No coverage submitted for this task"
+        },
+        {
+          "task_id": "task-041",
+          "store": "AliExpress",
+          "scope": "bulk-petg, bulk-pla, petg, petg-refill, pla, pla-plus, pla-refill",
+          "item_ids": [],
+          "status": "not_attempted",
+          "method": "none",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "No coverage submitted for this task"
+        },
+        {
+          "task_id": "task-042",
+          "store": "eBay",
+          "scope": "bulk-petg, bulk-pla, petg, petg-refill, pla, pla-plus, pla-refill",
+          "item_ids": [],
+          "status": "not_attempted",
+          "method": "none",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "No coverage submitted for this task"
+        },
+        {
+          "task_id": "task-043",
+          "store": "Walmart",
+          "scope": "bulk-petg, bulk-pla, petg, petg-refill, pla, pla-plus, pla-refill",
+          "item_ids": [],
+          "status": "not_attempted",
+          "method": "none",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "No coverage submitted for this task"
+        },
+        {
+          "task_id": "task-044",
+          "store": "Temu",
+          "scope": "bulk-petg, bulk-pla, petg, petg-refill, pla, pla-plus, pla-refill",
+          "item_ids": [],
+          "status": "not_attempted",
+          "method": "none",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "No coverage submitted for this task"
+        },
+        {
+          "task_id": "task-046",
+          "store": "SUNLU",
+          "scope": "bulk-petg, bulk-pla, petg, petg-refill, pla, pla-plus, pla-refill",
+          "item_ids": [],
+          "status": "not_attempted",
+          "method": "none",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "No coverage submitted for this task"
+        },
+        {
+          "task_id": "task-047",
+          "store": "JAYO",
+          "scope": "bulk-petg, bulk-pla, petg, petg-refill, pla, pla-plus, pla-refill",
+          "item_ids": [],
+          "status": "not_attempted",
+          "method": "none",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "No coverage submitted for this task"
+        },
+        {
+          "task_id": "task-048",
+          "store": "eSUN",
+          "scope": "bulk-petg, bulk-pla, petg, petg-refill, pla, pla-plus, pla-refill",
+          "item_ids": [],
+          "status": "not_attempted",
+          "method": "none",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "No coverage submitted for this task"
+        },
+        {
+          "task_id": "task-049",
+          "store": "Bambu Lab",
+          "scope": "bulk-petg, bulk-pla, petg, petg-refill, pla, pla-plus, pla-refill",
+          "item_ids": [],
+          "status": "not_attempted",
+          "method": "none",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "No coverage submitted for this task"
+        },
+        {
+          "task_id": "task-050",
+          "store": "Polymaker",
+          "scope": "bulk-petg, bulk-pla, petg, petg-refill, pla, pla-plus, pla-refill",
+          "item_ids": [],
+          "status": "not_attempted",
+          "method": "none",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "No coverage submitted for this task"
+        },
+        {
+          "task_id": "task-051",
+          "store": "Slickdeals",
+          "scope": "bulk-petg, bulk-pla, petg, petg-refill, pla, pla-plus, pla-refill",
+          "item_ids": [],
+          "status": "not_attempted",
+          "method": "none",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "No coverage submitted for this task"
+        },
+        {
+          "task_id": "task-052",
+          "store": "Reddit",
+          "scope": "bulk-petg, bulk-pla, petg, petg-refill, pla, pla-plus, pla-refill",
+          "item_ids": [],
+          "status": "not_attempted",
+          "method": "none",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "No coverage submitted for this task"
+        },
+        {
+          "task_id": "task-001",
+          "store": "Mouser",
+          "scope": "dfr1154",
+          "item_ids": [],
+          "status": "not_attempted",
+          "method": "none",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "No coverage submitted for this task"
+        },
+        {
+          "task_id": "task-002",
+          "store": "DigiKey",
+          "scope": "dfr1154",
+          "item_ids": [],
+          "status": "not_attempted",
+          "method": "none",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "No coverage submitted for this task"
+        },
+        {
+          "task_id": "task-003",
+          "store": "DFRobot",
+          "scope": "dfr1154",
+          "item_ids": [],
+          "status": "not_attempted",
+          "method": "none",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "No coverage submitted for this task"
+        },
+        {
+          "task_id": "task-004",
+          "store": "Mouser",
+          "scope": "dfr1154",
+          "item_ids": [],
+          "status": "not_attempted",
+          "method": "none",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "No coverage submitted for this task"
+        },
+        {
+          "task_id": "task-005",
+          "store": "DigiKey",
+          "scope": "dfr1154",
+          "item_ids": [],
+          "status": "not_attempted",
+          "method": "none",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "No coverage submitted for this task"
+        },
+        {
+          "task_id": "task-006",
+          "store": "DFRobot",
+          "scope": "dfr1154",
+          "item_ids": [],
+          "status": "not_attempted",
+          "method": "none",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "No coverage submitted for this task"
+        },
+        {
+          "task_id": "task-011",
+          "store": "OpenELAB",
+          "scope": "mlx90641",
+          "item_ids": [],
+          "status": "not_attempted",
+          "method": "none",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "No coverage submitted for this task"
+        },
+        {
+          "task_id": "task-012",
+          "store": "ShillehTek",
+          "scope": "amg8833",
+          "item_ids": [],
+          "status": "not_attempted",
+          "method": "none",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "No coverage submitted for this task"
+        },
+        {
+          "task_id": "task-014",
+          "store": "RobotShop USA",
+          "scope": "thermal-alt",
+          "item_ids": [],
+          "status": "not_attempted",
+          "method": "none",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "No coverage submitted for this task"
+        },
+        {
+          "task_id": "task-015",
+          "store": "ELEGOO US",
+          "scope": "pla",
+          "item_ids": [],
+          "status": "not_attempted",
+          "method": "none",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "No coverage submitted for this task"
+        },
+        {
+          "task_id": "task-016",
+          "store": "ELEGOO US",
+          "scope": "pla-plus",
+          "item_ids": [],
+          "status": "not_attempted",
+          "method": "none",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "No coverage submitted for this task"
+        },
+        {
+          "task_id": "task-017",
+          "store": "ELEGOO US",
+          "scope": "petg",
+          "item_ids": [],
+          "status": "not_attempted",
+          "method": "none",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "No coverage submitted for this task"
+        },
+        {
+          "task_id": "task-018",
+          "store": "ELEGOO US",
+          "scope": "bulk-pla",
+          "item_ids": [],
+          "status": "not_attempted",
+          "method": "none",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "No coverage submitted for this task"
+        },
+        {
+          "task_id": "task-019",
+          "store": "ELEGOO US",
+          "scope": "bulk-pla",
+          "item_ids": [],
+          "status": "not_attempted",
+          "method": "none",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "No coverage submitted for this task"
+        },
+        {
+          "task_id": "task-020",
+          "store": "ELEGOO US",
+          "scope": "bulk-petg",
+          "item_ids": [],
+          "status": "not_attempted",
+          "method": "none",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "No coverage submitted for this task"
+        },
+        {
+          "task_id": "task-021",
+          "store": "3D Universe",
+          "scope": "pla-refill",
+          "item_ids": [],
+          "status": "not_attempted",
+          "method": "none",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "No coverage submitted for this task"
+        },
+        {
+          "task_id": "task-022",
+          "store": "3D Universe",
+          "scope": "petg-refill",
+          "item_ids": [],
+          "status": "not_attempted",
+          "method": "none",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "No coverage submitted for this task"
+        },
+        {
+          "task_id": "task-023",
+          "store": "3D Universe",
+          "scope": "petg-refill",
+          "item_ids": [],
+          "status": "not_attempted",
+          "method": "none",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "No coverage submitted for this task"
+        },
+        {
+          "task_id": "task-013",
+          "store": "Adafruit",
+          "scope": "amg8833",
+          "item_ids": [],
+          "status": "not_attempted",
+          "method": "none",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "No coverage submitted for this task"
+        },
+        {
+          "task_id": "task-007",
+          "store": "Micro Center",
+          "scope": "mlx90640-55",
+          "item_ids": [],
+          "status": "not_attempted",
+          "method": "none",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "No coverage submitted for this task"
+        },
+        {
+          "task_id": "task-009",
+          "store": "RobotShop USA",
+          "scope": "mlx90640-110",
+          "item_ids": [],
+          "status": "not_attempted",
+          "method": "none",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "No coverage submitted for this task"
+        },
+        {
+          "task_id": "task-008",
+          "store": "Adafruit",
+          "scope": "mlx90640-55",
+          "item_ids": [],
+          "status": "not_attempted",
+          "method": "none",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "No coverage submitted for this task"
+        },
+        {
+          "task_id": "task-010",
+          "store": "Adafruit",
+          "scope": "mlx90640-110",
+          "item_ids": [],
+          "status": "not_attempted",
+          "method": "none",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "No coverage submitted for this task"
+        }
+      ],
+      "item_coverage": [
+        {
+          "item_id": "dfr1154",
+          "status": "found_no_price",
+          "planned": 22,
+          "counts": {
+            "price_found": 0,
+            "found_no_price": 1,
+            "not_found": 0,
+            "blocked": 0,
+            "searched_uncertain": 0,
+            "not_attempted": 21
+          },
+          "results": [
+            {
+              "task_id": "task-024",
+              "store": "Amazon",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-025",
+              "store": "AliExpress",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-026",
+              "store": "eBay",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-027",
+              "store": "Temu",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-028",
+              "store": "Walmart",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-029",
+              "store": "Newegg",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-030",
+              "store": "Mouser",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-031",
+              "store": "DigiKey",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-032",
+              "store": "Newark",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-033",
+              "store": "LCSC",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-035",
+              "store": "SparkFun",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-036",
+              "store": "Seeed Studio",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-037",
+              "store": "DFRobot",
+              "outcome": "found_no_price",
+              "notes": "Manufacturer product page identifies exact board and included speaker/cable; current price not exposed in retrieved text"
+            },
+            {
+              "task_id": "task-038",
+              "store": "Waveshare",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-039",
+              "store": "RobotShop",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-034",
+              "store": "Adafruit",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-001",
+              "store": "Mouser",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-002",
+              "store": "DigiKey",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-003",
+              "store": "DFRobot",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-004",
+              "store": "Mouser",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-005",
+              "store": "DigiKey",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-006",
+              "store": "DFRobot",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            }
+          ]
+        },
+        {
+          "item_id": "night-vision-alt",
+          "status": "not_attempted",
+          "planned": 16,
+          "counts": {
+            "price_found": 0,
+            "found_no_price": 0,
+            "not_found": 0,
+            "blocked": 0,
+            "searched_uncertain": 0,
+            "not_attempted": 16
+          },
+          "results": [
+            {
+              "task_id": "task-024",
+              "store": "Amazon",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-025",
+              "store": "AliExpress",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-026",
+              "store": "eBay",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-027",
+              "store": "Temu",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-028",
+              "store": "Walmart",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-029",
+              "store": "Newegg",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-030",
+              "store": "Mouser",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-031",
+              "store": "DigiKey",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-032",
+              "store": "Newark",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-033",
+              "store": "LCSC",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-035",
+              "store": "SparkFun",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-036",
+              "store": "Seeed Studio",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-037",
+              "store": "DFRobot",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-038",
+              "store": "Waveshare",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-039",
+              "store": "RobotShop",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-034",
+              "store": "Adafruit",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            }
+          ]
+        },
+        {
+          "item_id": "mlx90640-55",
+          "status": "not_attempted",
+          "planned": 18,
+          "counts": {
+            "price_found": 0,
+            "found_no_price": 0,
+            "not_found": 0,
+            "blocked": 0,
+            "searched_uncertain": 0,
+            "not_attempted": 18
+          },
+          "results": [
+            {
+              "task_id": "task-024",
+              "store": "Amazon",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-025",
+              "store": "AliExpress",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-026",
+              "store": "eBay",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-027",
+              "store": "Temu",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-028",
+              "store": "Walmart",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-029",
+              "store": "Newegg",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-030",
+              "store": "Mouser",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-031",
+              "store": "DigiKey",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-032",
+              "store": "Newark",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-033",
+              "store": "LCSC",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-035",
+              "store": "SparkFun",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-036",
+              "store": "Seeed Studio",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-037",
+              "store": "DFRobot",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-038",
+              "store": "Waveshare",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-039",
+              "store": "RobotShop",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-034",
+              "store": "Adafruit",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-007",
+              "store": "Micro Center",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-008",
+              "store": "Adafruit",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            }
+          ]
+        },
+        {
+          "item_id": "mlx90640-110",
+          "status": "not_attempted",
+          "planned": 18,
+          "counts": {
+            "price_found": 0,
+            "found_no_price": 0,
+            "not_found": 0,
+            "blocked": 0,
+            "searched_uncertain": 0,
+            "not_attempted": 18
+          },
+          "results": [
+            {
+              "task_id": "task-024",
+              "store": "Amazon",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-025",
+              "store": "AliExpress",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-026",
+              "store": "eBay",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-027",
+              "store": "Temu",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-028",
+              "store": "Walmart",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-029",
+              "store": "Newegg",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-030",
+              "store": "Mouser",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-031",
+              "store": "DigiKey",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-032",
+              "store": "Newark",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-033",
+              "store": "LCSC",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-035",
+              "store": "SparkFun",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-036",
+              "store": "Seeed Studio",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-037",
+              "store": "DFRobot",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-038",
+              "store": "Waveshare",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-039",
+              "store": "RobotShop",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-034",
+              "store": "Adafruit",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-009",
+              "store": "RobotShop USA",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-010",
+              "store": "Adafruit",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            }
+          ]
+        },
+        {
+          "item_id": "mlx90641",
+          "status": "not_attempted",
+          "planned": 17,
+          "counts": {
+            "price_found": 0,
+            "found_no_price": 0,
+            "not_found": 0,
+            "blocked": 0,
+            "searched_uncertain": 0,
+            "not_attempted": 17
+          },
+          "results": [
+            {
+              "task_id": "task-024",
+              "store": "Amazon",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-025",
+              "store": "AliExpress",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-026",
+              "store": "eBay",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-027",
+              "store": "Temu",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-028",
+              "store": "Walmart",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-029",
+              "store": "Newegg",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-030",
+              "store": "Mouser",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-031",
+              "store": "DigiKey",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-032",
+              "store": "Newark",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-033",
+              "store": "LCSC",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-035",
+              "store": "SparkFun",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-036",
+              "store": "Seeed Studio",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-037",
+              "store": "DFRobot",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-038",
+              "store": "Waveshare",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-039",
+              "store": "RobotShop",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-034",
+              "store": "Adafruit",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-011",
+              "store": "OpenELAB",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            }
+          ]
+        },
+        {
+          "item_id": "amg8833",
+          "status": "not_attempted",
+          "planned": 18,
+          "counts": {
+            "price_found": 0,
+            "found_no_price": 0,
+            "not_found": 0,
+            "blocked": 0,
+            "searched_uncertain": 0,
+            "not_attempted": 18
+          },
+          "results": [
+            {
+              "task_id": "task-024",
+              "store": "Amazon",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-025",
+              "store": "AliExpress",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-026",
+              "store": "eBay",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-027",
+              "store": "Temu",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-028",
+              "store": "Walmart",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-029",
+              "store": "Newegg",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-030",
+              "store": "Mouser",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-031",
+              "store": "DigiKey",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-032",
+              "store": "Newark",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-033",
+              "store": "LCSC",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-035",
+              "store": "SparkFun",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-036",
+              "store": "Seeed Studio",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-037",
+              "store": "DFRobot",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-038",
+              "store": "Waveshare",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-039",
+              "store": "RobotShop",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-034",
+              "store": "Adafruit",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-012",
+              "store": "ShillehTek",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-013",
+              "store": "Adafruit",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            }
+          ]
+        },
+        {
+          "item_id": "thermal-alt",
+          "status": "not_attempted",
+          "planned": 17,
+          "counts": {
+            "price_found": 0,
+            "found_no_price": 0,
+            "not_found": 0,
+            "blocked": 0,
+            "searched_uncertain": 0,
+            "not_attempted": 17
+          },
+          "results": [
+            {
+              "task_id": "task-024",
+              "store": "Amazon",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-025",
+              "store": "AliExpress",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-026",
+              "store": "eBay",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-027",
+              "store": "Temu",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-028",
+              "store": "Walmart",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-029",
+              "store": "Newegg",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-030",
+              "store": "Mouser",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-031",
+              "store": "DigiKey",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-032",
+              "store": "Newark",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-033",
+              "store": "LCSC",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-035",
+              "store": "SparkFun",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-036",
+              "store": "Seeed Studio",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-037",
+              "store": "DFRobot",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-038",
+              "store": "Waveshare",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-039",
+              "store": "RobotShop",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-034",
+              "store": "Adafruit",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-014",
+              "store": "RobotShop USA",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            }
+          ]
+        },
+        {
+          "item_id": "pla",
+          "status": "not_attempted",
+          "planned": 14,
+          "counts": {
+            "price_found": 0,
+            "found_no_price": 0,
+            "not_found": 0,
+            "blocked": 0,
+            "searched_uncertain": 0,
+            "not_attempted": 14
+          },
+          "results": [
+            {
+              "task_id": "task-040",
+              "store": "Amazon",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-041",
+              "store": "AliExpress",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-042",
+              "store": "eBay",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-043",
+              "store": "Walmart",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-044",
+              "store": "Temu",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-045",
+              "store": "ELEGOO",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-046",
+              "store": "SUNLU",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-047",
+              "store": "JAYO",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-048",
+              "store": "eSUN",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-049",
+              "store": "Bambu Lab",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-050",
+              "store": "Polymaker",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-051",
+              "store": "Slickdeals",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-052",
+              "store": "Reddit",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-015",
+              "store": "ELEGOO US",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            }
+          ]
+        },
+        {
+          "item_id": "pla-plus",
+          "status": "not_attempted",
+          "planned": 14,
+          "counts": {
+            "price_found": 0,
+            "found_no_price": 0,
+            "not_found": 0,
+            "blocked": 0,
+            "searched_uncertain": 0,
+            "not_attempted": 14
+          },
+          "results": [
+            {
+              "task_id": "task-040",
+              "store": "Amazon",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-041",
+              "store": "AliExpress",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-042",
+              "store": "eBay",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-043",
+              "store": "Walmart",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-044",
+              "store": "Temu",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-045",
+              "store": "ELEGOO",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-046",
+              "store": "SUNLU",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-047",
+              "store": "JAYO",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-048",
+              "store": "eSUN",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-049",
+              "store": "Bambu Lab",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-050",
+              "store": "Polymaker",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-051",
+              "store": "Slickdeals",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-052",
+              "store": "Reddit",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-016",
+              "store": "ELEGOO US",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            }
+          ]
+        },
+        {
+          "item_id": "petg",
+          "status": "not_attempted",
+          "planned": 14,
+          "counts": {
+            "price_found": 0,
+            "found_no_price": 0,
+            "not_found": 0,
+            "blocked": 0,
+            "searched_uncertain": 0,
+            "not_attempted": 14
+          },
+          "results": [
+            {
+              "task_id": "task-040",
+              "store": "Amazon",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-041",
+              "store": "AliExpress",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-042",
+              "store": "eBay",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-043",
+              "store": "Walmart",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-044",
+              "store": "Temu",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-045",
+              "store": "ELEGOO",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-046",
+              "store": "SUNLU",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-047",
+              "store": "JAYO",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-048",
+              "store": "eSUN",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-049",
+              "store": "Bambu Lab",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-050",
+              "store": "Polymaker",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-051",
+              "store": "Slickdeals",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-052",
+              "store": "Reddit",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-017",
+              "store": "ELEGOO US",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            }
+          ]
+        },
+        {
+          "item_id": "pla-refill",
+          "status": "not_attempted",
+          "planned": 14,
+          "counts": {
+            "price_found": 0,
+            "found_no_price": 0,
+            "not_found": 0,
+            "blocked": 0,
+            "searched_uncertain": 0,
+            "not_attempted": 14
+          },
+          "results": [
+            {
+              "task_id": "task-040",
+              "store": "Amazon",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-041",
+              "store": "AliExpress",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-042",
+              "store": "eBay",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-043",
+              "store": "Walmart",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-044",
+              "store": "Temu",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-045",
+              "store": "ELEGOO",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-046",
+              "store": "SUNLU",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-047",
+              "store": "JAYO",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-048",
+              "store": "eSUN",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-049",
+              "store": "Bambu Lab",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-050",
+              "store": "Polymaker",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-051",
+              "store": "Slickdeals",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-052",
+              "store": "Reddit",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-021",
+              "store": "3D Universe",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            }
+          ]
+        },
+        {
+          "item_id": "petg-refill",
+          "status": "not_attempted",
+          "planned": 15,
+          "counts": {
+            "price_found": 0,
+            "found_no_price": 0,
+            "not_found": 0,
+            "blocked": 0,
+            "searched_uncertain": 0,
+            "not_attempted": 15
+          },
+          "results": [
+            {
+              "task_id": "task-040",
+              "store": "Amazon",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-041",
+              "store": "AliExpress",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-042",
+              "store": "eBay",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-043",
+              "store": "Walmart",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-044",
+              "store": "Temu",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-045",
+              "store": "ELEGOO",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-046",
+              "store": "SUNLU",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-047",
+              "store": "JAYO",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-048",
+              "store": "eSUN",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-049",
+              "store": "Bambu Lab",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-050",
+              "store": "Polymaker",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-051",
+              "store": "Slickdeals",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-052",
+              "store": "Reddit",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-022",
+              "store": "3D Universe",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-023",
+              "store": "3D Universe",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            }
+          ]
+        },
+        {
+          "item_id": "bulk-pla",
+          "status": "not_attempted",
+          "planned": 15,
+          "counts": {
+            "price_found": 0,
+            "found_no_price": 0,
+            "not_found": 0,
+            "blocked": 0,
+            "searched_uncertain": 0,
+            "not_attempted": 15
+          },
+          "results": [
+            {
+              "task_id": "task-040",
+              "store": "Amazon",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-041",
+              "store": "AliExpress",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-042",
+              "store": "eBay",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-043",
+              "store": "Walmart",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-044",
+              "store": "Temu",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-045",
+              "store": "ELEGOO",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-046",
+              "store": "SUNLU",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-047",
+              "store": "JAYO",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-048",
+              "store": "eSUN",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-049",
+              "store": "Bambu Lab",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-050",
+              "store": "Polymaker",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-051",
+              "store": "Slickdeals",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-052",
+              "store": "Reddit",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-018",
+              "store": "ELEGOO US",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-019",
+              "store": "ELEGOO US",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            }
+          ]
+        },
+        {
+          "item_id": "bulk-petg",
+          "status": "price_found",
+          "planned": 14,
+          "counts": {
+            "price_found": 1,
+            "found_no_price": 0,
+            "not_found": 0,
+            "blocked": 0,
+            "searched_uncertain": 0,
+            "not_attempted": 13
+          },
+          "results": [
+            {
+              "task_id": "task-040",
+              "store": "Amazon",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-041",
+              "store": "AliExpress",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-042",
+              "store": "eBay",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-043",
+              "store": "Walmart",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-044",
+              "store": "Temu",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-045",
+              "store": "ELEGOO",
+              "outcome": "price_found",
+              "notes": "Accepted price observation"
+            },
+            {
+              "task_id": "task-046",
+              "store": "SUNLU",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-047",
+              "store": "JAYO",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-048",
+              "store": "eSUN",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-049",
+              "store": "Bambu Lab",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-050",
+              "store": "Polymaker",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-051",
+              "store": "Slickdeals",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-052",
+              "store": "Reddit",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-020",
+              "store": "ELEGOO US",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            }
+          ]
+        },
+        {
+          "item_id": "waveshare-thermal-45",
+          "status": "price_found",
+          "planned": 16,
+          "counts": {
+            "price_found": 1,
+            "found_no_price": 0,
+            "not_found": 0,
+            "blocked": 0,
+            "searched_uncertain": 0,
+            "not_attempted": 15
+          },
+          "results": [
+            {
+              "task_id": "task-024",
+              "store": "Amazon",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-025",
+              "store": "AliExpress",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-026",
+              "store": "eBay",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-027",
+              "store": "Temu",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-028",
+              "store": "Walmart",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-029",
+              "store": "Newegg",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-030",
+              "store": "Mouser",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-031",
+              "store": "DigiKey",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-032",
+              "store": "Newark",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-033",
+              "store": "LCSC",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-035",
+              "store": "SparkFun",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-036",
+              "store": "Seeed Studio",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-037",
+              "store": "DFRobot",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-038",
+              "store": "Waveshare",
+              "outcome": "price_found",
+              "notes": "Accepted price observation"
+            },
+            {
+              "task_id": "task-039",
+              "store": "RobotShop",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-034",
+              "store": "Adafruit",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            }
+          ]
+        },
+        {
+          "item_id": "waveshare-thermal-90",
+          "status": "price_found",
+          "planned": 16,
+          "counts": {
+            "price_found": 1,
+            "found_no_price": 0,
+            "not_found": 0,
+            "blocked": 0,
+            "searched_uncertain": 1,
+            "not_attempted": 14
+          },
+          "results": [
+            {
+              "task_id": "task-024",
+              "store": "Amazon",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-025",
+              "store": "AliExpress",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-026",
+              "store": "eBay",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-027",
+              "store": "Temu",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-028",
+              "store": "Walmart",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-029",
+              "store": "Newegg",
+              "outcome": "searched_uncertain",
+              "notes": "Matching 90-degree Newegg search result found, no current price verified"
+            },
+            {
+              "task_id": "task-030",
+              "store": "Mouser",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-031",
+              "store": "DigiKey",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-032",
+              "store": "Newark",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-033",
+              "store": "LCSC",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-035",
+              "store": "SparkFun",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-036",
+              "store": "Seeed Studio",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-037",
+              "store": "DFRobot",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-038",
+              "store": "Waveshare",
+              "outcome": "price_found",
+              "notes": "Accepted price observation"
+            },
+            {
+              "task_id": "task-039",
+              "store": "RobotShop",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-034",
+              "store": "Adafruit",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            }
+          ]
+        },
+        {
+          "item_id": "esp32-noir-kit",
+          "status": "not_attempted",
+          "planned": 16,
+          "counts": {
+            "price_found": 0,
+            "found_no_price": 0,
+            "not_found": 0,
+            "blocked": 0,
+            "searched_uncertain": 0,
+            "not_attempted": 16
+          },
+          "results": [
+            {
+              "task_id": "task-024",
+              "store": "Amazon",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-025",
+              "store": "AliExpress",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-026",
+              "store": "eBay",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-027",
+              "store": "Temu",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-028",
+              "store": "Walmart",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-029",
+              "store": "Newegg",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-030",
+              "store": "Mouser",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-031",
+              "store": "DigiKey",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-032",
+              "store": "Newark",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-033",
+              "store": "LCSC",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-035",
+              "store": "SparkFun",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-036",
+              "store": "Seeed Studio",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-037",
+              "store": "DFRobot",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-038",
+              "store": "Waveshare",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-039",
+              "store": "RobotShop",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-034",
+              "store": "Adafruit",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            }
+          ]
+        },
+        {
+          "item_id": "esp32-cam-five-pack",
+          "status": "found_no_price",
+          "planned": 16,
+          "counts": {
+            "price_found": 0,
+            "found_no_price": 3,
+            "not_found": 0,
+            "blocked": 0,
+            "searched_uncertain": 0,
+            "not_attempted": 13
+          },
+          "results": [
+            {
+              "task_id": "task-024",
+              "store": "Amazon",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-025",
+              "store": "AliExpress",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-026",
+              "store": "eBay",
+              "outcome": "found_no_price",
+              "notes": "Exact two-kit listing with programmer showed 16.30 USD and 5.75 USD shipping in an older indexed snapshot with expired November delivery dates; not fresh enough to publish"
+            },
+            {
+              "task_id": "task-027",
+              "store": "Temu",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-028",
+              "store": "Walmart",
+              "outcome": "found_no_price",
+              "notes": "Exact two-kit listing found but current price and stock not verified"
+            },
+            {
+              "task_id": "task-029",
+              "store": "Newegg",
+              "outcome": "found_no_price",
+              "notes": "Two public Newegg five-kit pages identified; one explicitly lists five boards, five cameras and five USB serial boards; price not exposed"
+            },
+            {
+              "task_id": "task-030",
+              "store": "Mouser",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-031",
+              "store": "DigiKey",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-032",
+              "store": "Newark",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-033",
+              "store": "LCSC",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-035",
+              "store": "SparkFun",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-036",
+              "store": "Seeed Studio",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-037",
+              "store": "DFRobot",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-038",
+              "store": "Waveshare",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-039",
+              "store": "RobotShop",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-034",
+              "store": "Adafruit",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            }
+          ]
+        },
+        {
+          "item_id": "esp32-s3-2mp",
+          "status": "searched_uncertain",
+          "planned": 16,
+          "counts": {
+            "price_found": 0,
+            "found_no_price": 0,
+            "not_found": 0,
+            "blocked": 0,
+            "searched_uncertain": 1,
+            "not_attempted": 15
+          },
+          "results": [
+            {
+              "task_id": "task-024",
+              "store": "Amazon",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-025",
+              "store": "AliExpress",
+              "outcome": "searched_uncertain",
+              "notes": "Site-restricted query returned no usable exact listing; availability not established"
+            },
+            {
+              "task_id": "task-026",
+              "store": "eBay",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-027",
+              "store": "Temu",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-028",
+              "store": "Walmart",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-029",
+              "store": "Newegg",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-030",
+              "store": "Mouser",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-031",
+              "store": "DigiKey",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-032",
+              "store": "Newark",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-033",
+              "store": "LCSC",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-035",
+              "store": "SparkFun",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-036",
+              "store": "Seeed Studio",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-037",
+              "store": "DFRobot",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-038",
+              "store": "Waveshare",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-039",
+              "store": "RobotShop",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-034",
+              "store": "Adafruit",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            }
+          ]
+        },
+        {
+          "item_id": "esp32-s3-5mp",
+          "status": "not_attempted",
+          "planned": 16,
+          "counts": {
+            "price_found": 0,
+            "found_no_price": 0,
+            "not_found": 0,
+            "blocked": 0,
+            "searched_uncertain": 0,
+            "not_attempted": 16
+          },
+          "results": [
+            {
+              "task_id": "task-024",
+              "store": "Amazon",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-025",
+              "store": "AliExpress",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-026",
+              "store": "eBay",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-027",
+              "store": "Temu",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-028",
+              "store": "Walmart",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-029",
+              "store": "Newegg",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-030",
+              "store": "Mouser",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-031",
+              "store": "DigiKey",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-032",
+              "store": "Newark",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-033",
+              "store": "LCSC",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-035",
+              "store": "SparkFun",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-036",
+              "store": "Seeed Studio",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-037",
+              "store": "DFRobot",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-038",
+              "store": "Waveshare",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-039",
+              "store": "RobotShop",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-034",
+              "store": "Adafruit",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            }
+          ]
+        },
+        {
+          "item_id": "esp32-s3-poe-cam",
+          "status": "not_attempted",
+          "planned": 16,
+          "counts": {
+            "price_found": 0,
+            "found_no_price": 0,
+            "not_found": 0,
+            "blocked": 0,
+            "searched_uncertain": 0,
+            "not_attempted": 16
+          },
+          "results": [
+            {
+              "task_id": "task-024",
+              "store": "Amazon",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-025",
+              "store": "AliExpress",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-026",
+              "store": "eBay",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-027",
+              "store": "Temu",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-028",
+              "store": "Walmart",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-029",
+              "store": "Newegg",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-030",
+              "store": "Mouser",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-031",
+              "store": "DigiKey",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-032",
+              "store": "Newark",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-033",
+              "store": "LCSC",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-035",
+              "store": "SparkFun",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-036",
+              "store": "Seeed Studio",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-037",
+              "store": "DFRobot",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-038",
+              "store": "Waveshare",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-039",
+              "store": "RobotShop",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-034",
+              "store": "Adafruit",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            }
+          ]
+        },
+        {
+          "item_id": "compact-local-wifi-camera",
+          "status": "found_no_price",
+          "planned": 16,
+          "counts": {
+            "price_found": 0,
+            "found_no_price": 1,
+            "not_found": 0,
+            "blocked": 0,
+            "searched_uncertain": 0,
+            "not_attempted": 15
+          },
+          "results": [
+            {
+              "task_id": "task-024",
+              "store": "Amazon",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-025",
+              "store": "AliExpress",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-026",
+              "store": "eBay",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-027",
+              "store": "Temu",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-028",
+              "store": "Walmart",
+              "outcome": "found_no_price",
+              "notes": "C120 listing showed 50.79 USD but out of stock; no current purchasable offer established"
+            },
+            {
+              "task_id": "task-029",
+              "store": "Newegg",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-030",
+              "store": "Mouser",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-031",
+              "store": "DigiKey",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-032",
+              "store": "Newark",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-033",
+              "store": "LCSC",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-035",
+              "store": "SparkFun",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-036",
+              "store": "Seeed Studio",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-037",
+              "store": "DFRobot",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-038",
+              "store": "Waveshare",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-039",
+              "store": "RobotShop",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-034",
+              "store": "Adafruit",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            }
+          ]
+        },
+        {
+          "item_id": "compact-open-firmware-camera",
+          "status": "not_attempted",
+          "planned": 16,
+          "counts": {
+            "price_found": 0,
+            "found_no_price": 0,
+            "not_found": 0,
+            "blocked": 0,
+            "searched_uncertain": 0,
+            "not_attempted": 16
+          },
+          "results": [
+            {
+              "task_id": "task-024",
+              "store": "Amazon",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-025",
+              "store": "AliExpress",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-026",
+              "store": "eBay",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-027",
+              "store": "Temu",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-028",
+              "store": "Walmart",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-029",
+              "store": "Newegg",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-030",
+              "store": "Mouser",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-031",
+              "store": "DigiKey",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-032",
+              "store": "Newark",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-033",
+              "store": "LCSC",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-035",
+              "store": "SparkFun",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-036",
+              "store": "Seeed Studio",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-037",
+              "store": "DFRobot",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-038",
+              "store": "Waveshare",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-039",
+              "store": "RobotShop",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-034",
+              "store": "Adafruit",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            }
+          ]
+        },
+        {
+          "item_id": "compact-940-local-camera",
+          "status": "searched_uncertain",
+          "planned": 16,
+          "counts": {
+            "price_found": 0,
+            "found_no_price": 0,
+            "not_found": 0,
+            "blocked": 1,
+            "searched_uncertain": 1,
+            "not_attempted": 14
+          },
+          "results": [
+            {
+              "task_id": "task-024",
+              "store": "Amazon",
+              "outcome": "blocked",
+              "notes": "Amazon domain denied automated access via robots.txt"
+            },
+            {
+              "task_id": "task-025",
+              "store": "AliExpress",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-026",
+              "store": "eBay",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-027",
+              "store": "Temu",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-028",
+              "store": "Walmart",
+              "outcome": "searched_uncertain",
+              "notes": "C120 manufacturer lists selectable 940 nm mode; close-focus and revision not established"
+            },
+            {
+              "task_id": "task-029",
+              "store": "Newegg",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-030",
+              "store": "Mouser",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-031",
+              "store": "DigiKey",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-032",
+              "store": "Newark",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-033",
+              "store": "LCSC",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-035",
+              "store": "SparkFun",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-036",
+              "store": "Seeed Studio",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-037",
+              "store": "DFRobot",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-038",
+              "store": "Waveshare",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-039",
+              "store": "RobotShop",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            },
+            {
+              "task_id": "task-034",
+              "store": "Adafruit",
+              "outcome": "not_attempted",
+              "notes": "No search recorded for this item"
+            }
+          ]
         }
       ],
       "rejected": []
