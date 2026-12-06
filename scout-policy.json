@@ -122,7 +122,8 @@
     "filament total and per kg",
     "exceptional new deals and restocks",
     "unattempted tasks and reason",
-    "commit and independent verification status"
+    "commit and independent verification status",
+    "Amazon price difference alerts from runner and source limitations; flag 25% or greater difference and at least USD 1 per comparable basis, in either direction; no alerts fabricated when Amazon prices are unavailable."
   ],
   "execution": {
     "strategy": "Adaptive persistence with breadth-first coverage, deeper investigation of promising leads, and saved partial results; resume older item/vendor pairs on later runs",
@@ -135,5 +136,21 @@
       "Publish a first checkpoint as soon as useful research outcomes exist, even if no price was found. Make additional cumulative checkpoints after each breadth-first pass or approximately five completed assignments; preserve time for final publication and readback. Do not wait for full catalog completion to save results.",
       "If the runtime stops providing useful research capacity, submit the accumulated evidence immediately, mark unfinished tasks, and report the limitation. The next run derives priority from actual recorded attempts, including blocked attempts, rather than treating failed searches as successes."
     ]
+  },
+  "amazon": {
+    "prime_assumption": "Assume the buyer has Prime. For an offer explicitly identified as Prime eligible, estimate standard shipping at zero, cite exact offer eligibility in shipping cost_evidence and label the assumption. If eligibility is unknown or non-Prime, leave shipping unknown unless independently documented. Never assume a Prime benefit for a different marketplace seller or variant.",
+    "camel": {
+      "status": "manual_only_pending_permission",
+      "url": "https://camelcamelcamel.com/",
+      "terms": "https://izer.camelcamelcamel.com/tos",
+      "support": "https://izer.camelcamelcamel.com/contact",
+      "reason": "Published terms prohibit automated data collection from site/emails and republication. Do not automatically ingest, scrape, collect email/RSS data or publish Camel data without express permission; manual use of their native consumer alerts and price-history links is available. Record this source limitation, not a product not-found outcome. Continue other permitted Amazon discovery routes. If permission is later obtained, verify exact ASIN, condition, variant, offer category, price timestamp, and whether shipping is already included; never double count shipping."
+    },
+    "price_difference": {
+      "percent": 25,
+      "minimum_usd_per_basis": 1,
+      "scope": "fresh comparable catalog offers, Amazon vs lowest comparable other-vendor price, both directions",
+      "rules": "Compare delivered normalized amounts only if both offers have complete delivered quotes; otherwise compare advertised item prices separately with missing shipping/tax disclosed. Prefer in-stock, use unknown-stock candidates only when no confirmed-stock counterpart and explicitly label. Check identical product or compatible equivalent, pack contents, condition and eligibility before calling a price gap meaningful. Report signed difference, reference seller, source URLs, confidence, and any qualification. Never treat a price lead as verified."
+    }
   }
 }
