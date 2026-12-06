@@ -586,6 +586,307 @@
       "quote_status": "estimated",
       "delivery": null,
       "notes": "Two units extrapolated from single-unit quote; free shipping above $35 with exceptions, estimated eligible; zero additional fees estimated. Tax estimated at 7% of known costs; checkout not verified."
+    },
+    {
+      "kg": null,
+      "shipping": null,
+      "tax": null,
+      "fees": null,
+      "stock": "in_stock",
+      "quote_status": "incomplete",
+      "delivery": "Can ship immediately",
+      "item_id": "dfr1154",
+      "checked_at": "2026-12-06T00:20:41Z",
+      "seller": "Mouser",
+      "variant": "DFR1154",
+      "url": "https://www.mouser.com/en/ProductDetail/DFRobot/DFR1154?qs=HMhDvBYWqvPp7wHjGlIwIw%3D%3D",
+      "quantity": 1,
+      "subtotal": 19.88,
+      "notes": "Manual Scout diagnostic: direct product page retrieved, 30 in stock; listing warns of possible 30% US tariff. Shipping, tariff and tax not verified; no checkout or order."
+    },
+    {
+      "kg": null,
+      "shipping": null,
+      "tax": null,
+      "fees": null,
+      "stock": "in_stock",
+      "quote_status": "incomplete",
+      "delivery": "Can ship immediately",
+      "item_id": "dfr1154",
+      "checked_at": "2026-12-06T00:20:41Z",
+      "seller": "Mouser",
+      "variant": "DFR1154",
+      "url": "https://www.mouser.com/en/ProductDetail/DFRobot/DFR1154?qs=HMhDvBYWqvPp7wHjGlIwIw%3D%3D",
+      "quantity": 2,
+      "subtotal": 39.76,
+      "notes": "Manual Scout diagnostic: direct product page reports 30 in stock and $19.88 single-unit price; two-unit subtotal extrapolated at listed unit price, not a quantity-specific checkout quote. Possible 30% US tariff; shipping, tax and actual tariff unknown."
+    },
+    {
+      "kg": null,
+      "shipping": null,
+      "tax": null,
+      "fees": null,
+      "stock": "in_stock",
+      "quote_status": "incomplete",
+      "delivery": null,
+      "item_id": "mlx90640-55",
+      "checked_at": "2026-12-06T00:21:24Z",
+      "seller": "Adafruit",
+      "variant": "MLX90640 55 degree breakout, SKU 4407",
+      "url": "https://www.adafruit.com/product/4407",
+      "quantity": 1,
+      "subtotal": 74.95,
+      "notes": "Manual Scout diagnostic: exact product page showed 63 in stock, $74.95 for 1–9 units. Shipping and tax calculated at checkout; no checkout access or order; total unknown."
+    },
+    {
+      "kg": null,
+      "shipping": null,
+      "tax": null,
+      "fees": null,
+      "stock": "in_stock",
+      "quote_status": "incomplete",
+      "delivery": null,
+      "item_id": "mlx90640-110",
+      "checked_at": "2026-12-06T00:21:24Z",
+      "seller": "Adafruit",
+      "variant": "MLX90640 110 degree breakout, SKU 4469",
+      "url": "https://www.adafruit.com/product/4469",
+      "quantity": 1,
+      "subtotal": 74.95,
+      "notes": "Manual Scout diagnostic: exact product page showed 31 in stock, $74.95 for 1–9 units. Shipping and tax calculated at checkout; no checkout access or order; total unknown."
+    }
+  ],
+  "research_runs": [
+    {
+      "checked_at": "2026-12-06T00:21:24Z",
+      "notes": "PARTIAL manual automation diagnostic. Read README and data; retailer lookup succeeded for selected listings; direct retailer retrieval failed for others. No anonymous checkout capability used; no purchase, complete delivered quote, or full catalog coverage. Remaining catalog and stores require further research. Real observations only.",
+      "sources": [
+        {
+          "store": "Mouser",
+          "scope": "DFR1154; one and two units",
+          "status": "partial",
+          "method": "general search; direct product page; shipping policy search",
+          "offers_recorded": 2,
+          "quote_attempts": 0,
+          "notes": "Exact listing available; two-unit subtotal extrapolated; interactive destination quote unavailable."
+        },
+        {
+          "store": "Adafruit",
+          "scope": "MLX90640 55 and 110 degree",
+          "status": "partial",
+          "method": "site-restricted search; exact product pages; shipping policy search",
+          "offers_recorded": 2,
+          "quote_attempts": 0,
+          "notes": "Prices and stock obtained; checkout-based costs unavailable."
+        },
+        {
+          "store": "DigiKey",
+          "scope": "DFR1154",
+          "status": "blocked",
+          "method": "general search; direct product page",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "Direct page returned Internal Error; cached search result not treated as fresh."
+        },
+        {
+          "store": "Waveshare",
+          "scope": "ESP32-S3 80x62 thermal camera and MLX90640/41",
+          "status": "partial",
+          "method": "catalog reference and site search; direct pages",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "Two direct pages returned Internal Error; other search results lacked verified price."
+        },
+        {
+          "store": "ELEGOO",
+          "scope": "Bulk PLA+ and filament",
+          "status": "partial",
+          "method": "site-restricted search; direct 10 kg page",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "Shipping policy retrieved; exact variant price and stock not verified."
+        },
+        {
+          "store": "TP-Link",
+          "scope": "Tapo C120 local streaming and 940 nm",
+          "status": "partial",
+          "method": "site-restricted search",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "Manufacturer documentation supports IR mode and RTSP/ONVIF; no retailer quote established."
+        },
+        {
+          "store": "Newark",
+          "scope": "DFR1154",
+          "status": "partial",
+          "method": "general search",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "Exact product result surfaced; price and stock not verified."
+        },
+        {
+          "store": "DFRobot",
+          "scope": "DFR1154",
+          "status": "partial",
+          "method": "general search",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "Manufacturer references surfaced; no direct store quote verified."
+        },
+        {
+          "store": "Amazon",
+          "scope": "Applicable active catalog items",
+          "status": "not_attempted",
+          "method": "none",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "Outside the bounded manual diagnostic run; not evidence of no offers."
+        },
+        {
+          "store": "AliExpress",
+          "scope": "Applicable active catalog items",
+          "status": "not_attempted",
+          "method": "none",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "Outside the bounded manual diagnostic run; not evidence of no offers."
+        },
+        {
+          "store": "eBay",
+          "scope": "Applicable active catalog items",
+          "status": "not_attempted",
+          "method": "none",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "Outside the bounded manual diagnostic run; not evidence of no offers."
+        },
+        {
+          "store": "Temu",
+          "scope": "Applicable active catalog items",
+          "status": "not_attempted",
+          "method": "none",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "Outside the bounded manual diagnostic run; not evidence of no offers."
+        },
+        {
+          "store": "Walmart",
+          "scope": "Applicable active catalog items",
+          "status": "not_attempted",
+          "method": "none",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "Outside the bounded manual diagnostic run; not evidence of no offers."
+        },
+        {
+          "store": "Newegg",
+          "scope": "Applicable active catalog items",
+          "status": "not_attempted",
+          "method": "none",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "Outside the bounded manual diagnostic run; not evidence of no offers."
+        },
+        {
+          "store": "LCSC",
+          "scope": "Applicable active catalog items",
+          "status": "not_attempted",
+          "method": "none",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "Outside the bounded manual diagnostic run; not evidence of no offers."
+        },
+        {
+          "store": "SparkFun",
+          "scope": "Applicable active catalog items",
+          "status": "not_attempted",
+          "method": "none",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "Outside the bounded manual diagnostic run; not evidence of no offers."
+        },
+        {
+          "store": "Seeed Studio",
+          "scope": "Applicable active catalog items",
+          "status": "not_attempted",
+          "method": "none",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "Outside the bounded manual diagnostic run; not evidence of no offers."
+        },
+        {
+          "store": "RobotShop",
+          "scope": "Applicable active catalog items",
+          "status": "not_attempted",
+          "method": "none",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "Outside the bounded manual diagnostic run; not evidence of no offers."
+        },
+        {
+          "store": "SUNLU",
+          "scope": "Applicable active catalog items",
+          "status": "not_attempted",
+          "method": "none",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "Outside the bounded manual diagnostic run; not evidence of no offers."
+        },
+        {
+          "store": "JAYO",
+          "scope": "Applicable active catalog items",
+          "status": "not_attempted",
+          "method": "none",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "Outside the bounded manual diagnostic run; not evidence of no offers."
+        },
+        {
+          "store": "eSUN",
+          "scope": "Applicable active catalog items",
+          "status": "not_attempted",
+          "method": "none",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "Outside the bounded manual diagnostic run; not evidence of no offers."
+        },
+        {
+          "store": "Bambu Lab",
+          "scope": "Applicable active catalog items",
+          "status": "not_attempted",
+          "method": "none",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "Outside the bounded manual diagnostic run; not evidence of no offers."
+        },
+        {
+          "store": "Polymaker",
+          "scope": "Applicable active catalog items",
+          "status": "not_attempted",
+          "method": "none",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "Outside the bounded manual diagnostic run; not evidence of no offers."
+        },
+        {
+          "store": "Slickdeals",
+          "scope": "Applicable active catalog items",
+          "status": "not_attempted",
+          "method": "none",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "Outside the bounded manual diagnostic run; not evidence of no offers."
+        },
+        {
+          "store": "Reddit",
+          "scope": "Applicable active catalog items",
+          "status": "not_attempted",
+          "method": "none",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "Outside the bounded manual diagnostic run; not evidence of no offers."
+        }
+      ]
     }
   ]
 }
