@@ -183,6 +183,14 @@
       "target": 15,
       "basis": "camera",
       "reference_url": "https://www.tp-link.com/us/home-networking/cloud-camera/tapo-c120/"
+    },
+    {
+      "id": "lizardcam-940-wifi-package",
+      "project": "LizardCam",
+      "name": "LizardCam complete 940 nm Wi-Fi camera package",
+      "target": null,
+      "basis": "camera",
+      "reference_url": "https://github.com/mrgarmise/component-scout/blob/main/LIZARDCAM-PACKAGES.md"
     }
   ],
   "observations": [
