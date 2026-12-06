@@ -29,7 +29,24 @@ function plan(d){
 const items=catalog(d), tasks=[],seen=new Set();
 for(const o of d.observations){if(!items.has(o.item_id)||!https(o.url)||/neweggbusiness\.com/i.test(o.url))continue;const key=stable([o.item_id,o.seller,o.url,o.quantity,o.kg]);if(seen.has(key))continue;seen.add(key);tasks.push({kind:"tracking",store:o.seller,item_ids:[o.item_id],url:o.url,quantity:o.quantity,kg:o.kg})}
 for(const group of ["electronics","filament"]){const ids=d.items.filter(i=>group==="filament"?i.basis==="kg":i.basis!=="kg").map(i=>i.id);if(ids.length)for(const store of stores[group])tasks.push({kind:"discovery",store,item_ids:ids})}
-return tasks.map((t,i)=>({...t,task_id:"task-"+String(i+1).padStart(3,"0")}))
+// Rotate by recorded attempts, not by success alone: permanently blocked sites
+// must not keep winning the queue. Never remove an assignment from the plan.
+const key=(store,id)=>stable([String(store).toLowerCase(),id]), last=new Map(), itemLast=new Map(), storeLast=new Map();
+const record=(store,id,time)=>{if(!str(store)||!items.has(id)||!Number.isFinite(time))return;for(const [map,k] of [[last,key(store,id)],[itemLast,id],[storeLast,String(store).toLowerCase()]])map.set(k,Math.max(map.get(k)||0,time))};
+for(const r of d.research_runs||[]){
+ const time=Date.parse(r.checked_at);
+ if(Array.isArray(r.item_coverage)){
+  for(const c of r.item_coverage)for(const a of c.results||[])if(a.outcome!=="not_attempted")record(a.store,c.item_id,time);
+ }else for(const a of r.sources||[])if(a.status!=="not_attempted")for(const id of a.item_ids||[])record(a.store,id,time);
+}
+const hasPrice=new Set(d.observations.filter(o=>money(o.subtotal)).map(o=>o.item_id));
+const rank=(store,id)=>[last.get(key(store,id))||0,hasPrice.has(id)?1:0,itemLast.get(id)||0];
+const cmp=(a,b)=>{for(let i=0;i<a.length;i++){if(a[i]!==b[i])return a[i]-b[i]}return 0};
+const ordered=tasks.map((t,i)=>{
+ const item_ids=[...t.item_ids].sort((a,b)=>cmp(rank(t.store,a),rank(t.store,b))||a.localeCompare(b));
+ return {...t,item_ids,task_id:"task-"+String(i+1).padStart(3,"0"),priority:rank(t.store,item_ids[0]),last_store_attempt:storeLast.get(String(t.store).toLowerCase())||0};
+}).sort((a,b)=>cmp(a.priority,b.priority)||a.last_store_attempt-b.last_store_attempt||(a.kind==="discovery"?0:1)-(b.kind==="discovery"?0:1)||a.task_id.localeCompare(b.task_id));
+return ordered.map((t,i)=>({...t,priority_order:i+1}))
 }
 const itemOutcomes=["not_found","found_no_price","blocked","searched_uncertain","price_found"];
 function validateSource(s,t){assert(s&&Object.keys(s).every(k=>["task_id","store","scope","status","method","offers_recorded","quote_attempts","notes","item_ids","item_results"].includes(k)),"Unknown source field");assert(s&&s.task_id===t.task_id&&s.store===t.store,"Unknown source task");assert(statuses.includes(s.status)&&str(s.scope)&&str(s.method)&&str(s.notes),"Invalid source record");for(const k of ["offers_recorded","quote_attempts"])assert(s[k]===null||(Number.isInteger(s[k])&&s[k]>=0),"Invalid "+k);assert(Array.isArray(s.item_ids)&&new Set(s.item_ids).size===s.item_ids.length&&s.item_ids.every(x=>t.item_ids.includes(x)),"Invalid source item scope");assert(s.status!=="checked"||t.item_ids.every(x=>s.item_ids.includes(x)),"Checked source missing items");if(s.item_results!==undefined){assert(Array.isArray(s.item_results),"Invalid item_results");const seen=new Set();for(const r of s.item_results){assert(r&&Object.keys(r).every(k=>["item_id","outcome","notes"].includes(k))&&s.item_ids.includes(r.item_id)&&!seen.has(r.item_id)&&itemOutcomes.includes(r.outcome)&&str(r.notes),"Invalid per-item result");publicText(r.notes);seen.add(r.item_id)}assert(s.item_ids.every(id=>seen.has(id)),"Missing per-item result");assert(s.status!=="not_attempted"||s.item_results.length===0,"Unattempted task cannot contain results");assert(s.status!=="blocked"||s.item_results.every(r=>r.outcome==="blocked"),"Blocked task cannot claim search results");assert(s.status!=="checked"||s.item_results.every(r=>!["blocked","searched_uncertain"].includes(r.outcome)),"Checked task has incomplete search results")}return s}
