@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0"><head><title>Component Scout - Camel native public feeds</title></head><body>
+<outline text="Camel highlighted deals" title="Camel highlighted deals" type="rss" xmlUrl="https://izer.camelcamelcamel.com/highlights.xml" htmlUrl="https://izer.camelcamelcamel.com/highlights"/>
+<outline text="Camel popular deals" title="Camel popular deals" type="rss" xmlUrl="https://izer.camelcamelcamel.com/popular.xml?deal=1" htmlUrl="https://izer.camelcamelcamel.com/popular"/>
+<outline text="Camel top price drops" title="Camel top price drops" type="rss" xmlUrl="https://izer.camelcamelcamel.com/top_drops/feed" htmlUrl="https://izer.camelcamelcamel.com/top_drops"/>
+</body></opml>
