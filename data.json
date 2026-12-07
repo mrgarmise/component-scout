@@ -191,6 +191,34 @@
       "target": null,
       "basis": "camera",
       "reference_url": "https://github.com/mrgarmise/component-scout/blob/main/LIZARDCAM-PACKAGES.md"
+    },
+    {
+      "id": "esp32-microusb-cable-five",
+      "project": "Reusable camera hardware",
+      "name": "Five USB-A to Micro-USB data and power cables",
+      "target": 10,
+      "basis": "unit"
+    },
+    {
+      "id": "esp32-usb-power-five",
+      "project": "Reusable camera hardware",
+      "name": "Five regulated 5 V USB wall adapters",
+      "target": 25,
+      "basis": "unit"
+    },
+    {
+      "id": "esp32-usb-power-station",
+      "project": "Reusable camera hardware",
+      "name": "USB charging station for five cameras",
+      "target": 25,
+      "basis": "unit"
+    },
+    {
+      "id": "esp32-powered-data-hub",
+      "project": "Reusable camera hardware",
+      "name": "Externally powered USB data hub (five or more ports)",
+      "target": 40,
+      "basis": "unit"
     }
   ],
   "observations": [
