@@ -3871,6 +3871,162 @@
           "basis": "Any mandatory fees beyond listed amounts were not established."
         }
       }
+    },
+    {
+      "seller": "ELEGOO",
+      "variant": "Black Standard PLA 1.75 mm, 10 × 1 kg spools",
+      "url": "https://us.elegoo.com/collections/elegoo-3d-printer-filaments-for-fdm-3d-printing/products/elegoo-10kg-pla-filament-1-75mm-fdm-3d-printer-filament-1",
+      "quantity": 10,
+      "kg": 10,
+      "item_id": "bulk-pla",
+      "task_id": "fixed-1",
+      "checked_at": "2026-12-09T16:44:54.614Z",
+      "subtotal": 89.99,
+      "shipping": null,
+      "tax": null,
+      "fees": null,
+      "stock": "unknown",
+      "quote_status": "incomplete",
+      "delivery": null,
+      "notes": "Exact black 10 kg bundle headline at $89.99; its navigation tile showed $99.99. Checkout and stock not confirmed.",
+      "consumer_eligible": true,
+      "evidence_method": "indexed_listing",
+      "cost_evidence": {
+        "subtotal": {
+          "status": "confirmed",
+          "basis": "Advertised price for the fixed SKU and physical quantity from the linked merchant listing.",
+          "source_url": "https://us.elegoo.com/collections/elegoo-3d-printer-filaments-for-fdm-3d-printing/products/elegoo-10kg-pla-filament-1-75mm-fdm-3d-printer-filament-1"
+        },
+        "shipping": {
+          "status": "unknown",
+          "basis": "Not verified on this public listing; no checkout performed."
+        },
+        "tax": {
+          "status": "unknown",
+          "basis": "Not verified on this public listing; no checkout performed."
+        },
+        "fees": {
+          "status": "unknown",
+          "basis": "Not verified on this public listing; no checkout performed."
+        }
+      }
+    },
+    {
+      "seller": "ELEGOO",
+      "variant": "White Rapid PETG 1.75 mm, 10 × 1 kg spools",
+      "url": "https://us.elegoo.com/collections/10kg-filament-bundles/products/rapid-petg-filament-white-10-kg",
+      "quantity": 10,
+      "kg": 10,
+      "item_id": "bulk-petg",
+      "task_id": "fixed-2",
+      "checked_at": "2026-12-09T16:44:54.614Z",
+      "subtotal": 89.99,
+      "shipping": null,
+      "tax": null,
+      "fees": null,
+      "stock": "unknown",
+      "quote_status": "incomplete",
+      "delivery": null,
+      "notes": "Exact white 10 kg bundle headline at $89.99. The shopping feed showed a $109.99 sale price; checkout not confirmed.",
+      "consumer_eligible": true,
+      "evidence_method": "indexed_listing",
+      "cost_evidence": {
+        "subtotal": {
+          "status": "confirmed",
+          "basis": "Advertised price for the fixed SKU and physical quantity from the linked merchant listing.",
+          "source_url": "https://us.elegoo.com/collections/10kg-filament-bundles/products/rapid-petg-filament-white-10-kg"
+        },
+        "shipping": {
+          "status": "unknown",
+          "basis": "Not verified on this public listing; no checkout performed."
+        },
+        "tax": {
+          "status": "unknown",
+          "basis": "Not verified on this public listing; no checkout performed."
+        },
+        "fees": {
+          "status": "unknown",
+          "basis": "Not verified on this public listing; no checkout performed."
+        }
+      }
+    },
+    {
+      "seller": "Monoprice",
+      "variant": "Five Monoprice 5457 USB-A to Micro-B 3 ft 28/24 AWG data and power cables",
+      "url": "https://www.monoprice.com/product?p_id=5457",
+      "quantity": 1,
+      "kg": null,
+      "item_id": "esp32-microusb-cable-five",
+      "task_id": "fixed-4",
+      "checked_at": "2026-12-09T16:44:54.614Z",
+      "subtotal": 11.85,
+      "shipping": null,
+      "tax": null,
+      "fees": null,
+      "stock": "in_stock",
+      "quote_status": "incomplete",
+      "delivery": null,
+      "notes": "Public stock and USD 2.37 tier for 2–9 identical cables. Five singles cost $11.85 before shipping and tax, above target.",
+      "consumer_eligible": true,
+      "evidence_method": "indexed_listing",
+      "cost_evidence": {
+        "subtotal": {
+          "status": "confirmed",
+          "basis": "Advertised price for the fixed SKU and physical quantity from the linked merchant listing.",
+          "source_url": "https://www.monoprice.com/product?p_id=5457"
+        },
+        "shipping": {
+          "status": "unknown",
+          "basis": "Not verified on this public listing; no checkout performed."
+        },
+        "tax": {
+          "status": "unknown",
+          "basis": "Not verified on this public listing; no checkout performed."
+        },
+        "fees": {
+          "status": "unknown",
+          "basis": "Not verified on this public listing; no checkout performed."
+        }
+      }
+    },
+    {
+      "seller": "Monoprice",
+      "variant": "Monoprice 21672 externally powered seven-port USB 3.0 data hub with AC adapter",
+      "url": "https://www.monoprice.com/Product?p_id=21672",
+      "quantity": 1,
+      "kg": null,
+      "item_id": "esp32-powered-data-hub",
+      "task_id": "fixed-5",
+      "checked_at": "2026-12-09T16:44:54.614Z",
+      "subtotal": 34.99,
+      "shipping": null,
+      "tax": null,
+      "fees": null,
+      "stock": "in_stock",
+      "quote_status": "incomplete",
+      "delivery": null,
+      "notes": "Advertised in stock with AC adapter. Simultaneous available current across five data ports, upstream backfeed behavior and landed price remain unverified.",
+      "consumer_eligible": true,
+      "evidence_method": "indexed_listing",
+      "cost_evidence": {
+        "subtotal": {
+          "status": "confirmed",
+          "basis": "Advertised price for the fixed SKU and physical quantity from the linked merchant listing.",
+          "source_url": "https://www.monoprice.com/Product?p_id=21672"
+        },
+        "shipping": {
+          "status": "unknown",
+          "basis": "Not verified on this public listing; no checkout performed."
+        },
+        "tax": {
+          "status": "unknown",
+          "basis": "Not verified on this public listing; no checkout performed."
+        },
+        "fees": {
+          "status": "unknown",
+          "basis": "Not verified on this public listing; no checkout performed."
+        }
+      }
     }
   ],
   "research_runs": [
@@ -59116,6 +59272,561 @@
             {
               "task_id": "supplemental-bh",
               "store": "B&H",
+              "outcome": "price_found",
+              "notes": "Accepted price observation"
+            }
+          ]
+        }
+      ],
+      "rejected": [
+        "Catalog changed during run; newly added items require coverage"
+      ]
+    },
+    {
+      "checked_at": "2026-12-09T16:44:59.814Z",
+      "run_id": "scout-fixed-2026-12-09",
+      "phase": "final",
+      "outcome": "partial",
+      "notes": "Mission partial; 4 accepted observations; 1 rejected records. Fixed watch: 5 of 5 listings accounted for. Old catalog categories are outside this watch; the legacy publisher may flag these intentional omissions. This run is not a broad market scan. Advertised prices only; taxes, shipping and fees are not verified.",
+      "sources": [
+        {
+          "task_id": "fixed-1",
+          "store": "ELEGOO",
+          "scope": "bulk-pla",
+          "item_ids": [
+            "bulk-pla"
+          ],
+          "status": "checked",
+          "method": "Fixed-SKU authorized product feed or public search index",
+          "offers_recorded": 1,
+          "quote_attempts": 0,
+          "notes": "Exact black 10 kg bundle headline at $89.99; its navigation tile showed $99.99. Checkout and stock not confirmed.",
+          "item_results": [
+            {
+              "item_id": "bulk-pla",
+              "outcome": "price_found",
+              "notes": "Exact black 10 kg bundle headline at $89.99; its navigation tile showed $99.99. Checkout and stock not confirmed."
+            }
+          ]
+        },
+        {
+          "task_id": "fixed-2",
+          "store": "ELEGOO",
+          "scope": "bulk-petg",
+          "item_ids": [
+            "bulk-petg"
+          ],
+          "status": "checked",
+          "method": "Fixed-SKU authorized product feed or public search index",
+          "offers_recorded": 1,
+          "quote_attempts": 0,
+          "notes": "Exact white 10 kg bundle headline at $89.99. The shopping feed showed a $109.99 sale price; checkout not confirmed.",
+          "item_results": [
+            {
+              "item_id": "bulk-petg",
+              "outcome": "price_found",
+              "notes": "Exact white 10 kg bundle headline at $89.99. The shopping feed showed a $109.99 sale price; checkout not confirmed."
+            }
+          ]
+        },
+        {
+          "task_id": "fixed-3",
+          "store": "Newegg",
+          "scope": "esp32-cam-five-pack",
+          "item_ids": [
+            "esp32-cam-five-pack"
+          ],
+          "status": "checked",
+          "method": "Fixed-SKU authorized product feed or public search index",
+          "offers_recorded": 0,
+          "quote_attempts": 0,
+          "notes": "The named seller lists $113.99 for this five-pack, or $22.80 per set before extras, above the $50 total target. Not the canceled listing; no deal claimed.",
+          "item_results": [
+            {
+              "item_id": "esp32-cam-five-pack",
+              "outcome": "found_no_price",
+              "notes": "The named seller lists $113.99 for this five-pack, or $22.80 per set before extras, above the $50 total target. Not the canceled listing; no deal claimed."
+            }
+          ]
+        },
+        {
+          "task_id": "fixed-4",
+          "store": "Monoprice",
+          "scope": "esp32-microusb-cable-five",
+          "item_ids": [
+            "esp32-microusb-cable-five"
+          ],
+          "status": "checked",
+          "method": "Fixed-SKU authorized product feed or public search index",
+          "offers_recorded": 1,
+          "quote_attempts": 0,
+          "notes": "Public stock and USD 2.37 tier for 2–9 identical cables. Five singles cost $11.85 before shipping and tax, above target.",
+          "item_results": [
+            {
+              "item_id": "esp32-microusb-cable-five",
+              "outcome": "price_found",
+              "notes": "Public stock and USD 2.37 tier for 2–9 identical cables. Five singles cost $11.85 before shipping and tax, above target."
+            }
+          ]
+        },
+        {
+          "task_id": "fixed-5",
+          "store": "Monoprice",
+          "scope": "esp32-powered-data-hub",
+          "item_ids": [
+            "esp32-powered-data-hub"
+          ],
+          "status": "checked",
+          "method": "Fixed-SKU authorized product feed or public search index",
+          "offers_recorded": 1,
+          "quote_attempts": 0,
+          "notes": "Advertised in stock with AC adapter. Simultaneous available current across five data ports, upstream backfeed behavior and landed price remain unverified.",
+          "item_results": [
+            {
+              "item_id": "esp32-powered-data-hub",
+              "outcome": "price_found",
+              "notes": "Advertised in stock with AC adapter. Simultaneous available current across five data ports, upstream backfeed behavior and landed price remain unverified."
+            }
+          ]
+        }
+      ],
+      "item_coverage": [
+        {
+          "item_id": "dfr1154",
+          "status": "not_attempted",
+          "planned": 0,
+          "counts": {
+            "price_found": 0,
+            "found_no_price": 0,
+            "not_found": 0,
+            "blocked": 0,
+            "searched_uncertain": 0,
+            "not_attempted": 0
+          },
+          "results": []
+        },
+        {
+          "item_id": "night-vision-alt",
+          "status": "not_attempted",
+          "planned": 0,
+          "counts": {
+            "price_found": 0,
+            "found_no_price": 0,
+            "not_found": 0,
+            "blocked": 0,
+            "searched_uncertain": 0,
+            "not_attempted": 0
+          },
+          "results": []
+        },
+        {
+          "item_id": "mlx90640-55",
+          "status": "not_attempted",
+          "planned": 0,
+          "counts": {
+            "price_found": 0,
+            "found_no_price": 0,
+            "not_found": 0,
+            "blocked": 0,
+            "searched_uncertain": 0,
+            "not_attempted": 0
+          },
+          "results": []
+        },
+        {
+          "item_id": "mlx90640-110",
+          "status": "not_attempted",
+          "planned": 0,
+          "counts": {
+            "price_found": 0,
+            "found_no_price": 0,
+            "not_found": 0,
+            "blocked": 0,
+            "searched_uncertain": 0,
+            "not_attempted": 0
+          },
+          "results": []
+        },
+        {
+          "item_id": "mlx90641",
+          "status": "not_attempted",
+          "planned": 0,
+          "counts": {
+            "price_found": 0,
+            "found_no_price": 0,
+            "not_found": 0,
+            "blocked": 0,
+            "searched_uncertain": 0,
+            "not_attempted": 0
+          },
+          "results": []
+        },
+        {
+          "item_id": "amg8833",
+          "status": "not_attempted",
+          "planned": 0,
+          "counts": {
+            "price_found": 0,
+            "found_no_price": 0,
+            "not_found": 0,
+            "blocked": 0,
+            "searched_uncertain": 0,
+            "not_attempted": 0
+          },
+          "results": []
+        },
+        {
+          "item_id": "thermal-alt",
+          "status": "not_attempted",
+          "planned": 0,
+          "counts": {
+            "price_found": 0,
+            "found_no_price": 0,
+            "not_found": 0,
+            "blocked": 0,
+            "searched_uncertain": 0,
+            "not_attempted": 0
+          },
+          "results": []
+        },
+        {
+          "item_id": "pla",
+          "status": "not_attempted",
+          "planned": 0,
+          "counts": {
+            "price_found": 0,
+            "found_no_price": 0,
+            "not_found": 0,
+            "blocked": 0,
+            "searched_uncertain": 0,
+            "not_attempted": 0
+          },
+          "results": []
+        },
+        {
+          "item_id": "pla-plus",
+          "status": "not_attempted",
+          "planned": 0,
+          "counts": {
+            "price_found": 0,
+            "found_no_price": 0,
+            "not_found": 0,
+            "blocked": 0,
+            "searched_uncertain": 0,
+            "not_attempted": 0
+          },
+          "results": []
+        },
+        {
+          "item_id": "petg",
+          "status": "not_attempted",
+          "planned": 0,
+          "counts": {
+            "price_found": 0,
+            "found_no_price": 0,
+            "not_found": 0,
+            "blocked": 0,
+            "searched_uncertain": 0,
+            "not_attempted": 0
+          },
+          "results": []
+        },
+        {
+          "item_id": "pla-refill",
+          "status": "not_attempted",
+          "planned": 0,
+          "counts": {
+            "price_found": 0,
+            "found_no_price": 0,
+            "not_found": 0,
+            "blocked": 0,
+            "searched_uncertain": 0,
+            "not_attempted": 0
+          },
+          "results": []
+        },
+        {
+          "item_id": "petg-refill",
+          "status": "not_attempted",
+          "planned": 0,
+          "counts": {
+            "price_found": 0,
+            "found_no_price": 0,
+            "not_found": 0,
+            "blocked": 0,
+            "searched_uncertain": 0,
+            "not_attempted": 0
+          },
+          "results": []
+        },
+        {
+          "item_id": "bulk-pla",
+          "status": "price_found",
+          "planned": 1,
+          "counts": {
+            "price_found": 1,
+            "found_no_price": 0,
+            "not_found": 0,
+            "blocked": 0,
+            "searched_uncertain": 0,
+            "not_attempted": 0
+          },
+          "results": [
+            {
+              "task_id": "fixed-1",
+              "store": "ELEGOO",
+              "outcome": "price_found",
+              "notes": "Accepted price observation"
+            }
+          ]
+        },
+        {
+          "item_id": "bulk-petg",
+          "status": "price_found",
+          "planned": 1,
+          "counts": {
+            "price_found": 1,
+            "found_no_price": 0,
+            "not_found": 0,
+            "blocked": 0,
+            "searched_uncertain": 0,
+            "not_attempted": 0
+          },
+          "results": [
+            {
+              "task_id": "fixed-2",
+              "store": "ELEGOO",
+              "outcome": "price_found",
+              "notes": "Accepted price observation"
+            }
+          ]
+        },
+        {
+          "item_id": "waveshare-thermal-45",
+          "status": "not_attempted",
+          "planned": 0,
+          "counts": {
+            "price_found": 0,
+            "found_no_price": 0,
+            "not_found": 0,
+            "blocked": 0,
+            "searched_uncertain": 0,
+            "not_attempted": 0
+          },
+          "results": []
+        },
+        {
+          "item_id": "waveshare-thermal-90",
+          "status": "not_attempted",
+          "planned": 0,
+          "counts": {
+            "price_found": 0,
+            "found_no_price": 0,
+            "not_found": 0,
+            "blocked": 0,
+            "searched_uncertain": 0,
+            "not_attempted": 0
+          },
+          "results": []
+        },
+        {
+          "item_id": "esp32-noir-kit",
+          "status": "not_attempted",
+          "planned": 0,
+          "counts": {
+            "price_found": 0,
+            "found_no_price": 0,
+            "not_found": 0,
+            "blocked": 0,
+            "searched_uncertain": 0,
+            "not_attempted": 0
+          },
+          "results": []
+        },
+        {
+          "item_id": "esp32-cam-five-pack",
+          "status": "found_no_price",
+          "planned": 1,
+          "counts": {
+            "price_found": 0,
+            "found_no_price": 1,
+            "not_found": 0,
+            "blocked": 0,
+            "searched_uncertain": 0,
+            "not_attempted": 0
+          },
+          "results": [
+            {
+              "task_id": "fixed-3",
+              "store": "Newegg",
+              "outcome": "found_no_price",
+              "notes": "The named seller lists $113.99 for this five-pack, or $22.80 per set before extras, above the $50 total target. Not the canceled listing; no deal claimed."
+            }
+          ]
+        },
+        {
+          "item_id": "esp32-s3-2mp",
+          "status": "not_attempted",
+          "planned": 0,
+          "counts": {
+            "price_found": 0,
+            "found_no_price": 0,
+            "not_found": 0,
+            "blocked": 0,
+            "searched_uncertain": 0,
+            "not_attempted": 0
+          },
+          "results": []
+        },
+        {
+          "item_id": "esp32-s3-5mp",
+          "status": "not_attempted",
+          "planned": 0,
+          "counts": {
+            "price_found": 0,
+            "found_no_price": 0,
+            "not_found": 0,
+            "blocked": 0,
+            "searched_uncertain": 0,
+            "not_attempted": 0
+          },
+          "results": []
+        },
+        {
+          "item_id": "esp32-s3-poe-cam",
+          "status": "not_attempted",
+          "planned": 0,
+          "counts": {
+            "price_found": 0,
+            "found_no_price": 0,
+            "not_found": 0,
+            "blocked": 0,
+            "searched_uncertain": 0,
+            "not_attempted": 0
+          },
+          "results": []
+        },
+        {
+          "item_id": "compact-local-wifi-camera",
+          "status": "not_attempted",
+          "planned": 0,
+          "counts": {
+            "price_found": 0,
+            "found_no_price": 0,
+            "not_found": 0,
+            "blocked": 0,
+            "searched_uncertain": 0,
+            "not_attempted": 0
+          },
+          "results": []
+        },
+        {
+          "item_id": "compact-open-firmware-camera",
+          "status": "not_attempted",
+          "planned": 0,
+          "counts": {
+            "price_found": 0,
+            "found_no_price": 0,
+            "not_found": 0,
+            "blocked": 0,
+            "searched_uncertain": 0,
+            "not_attempted": 0
+          },
+          "results": []
+        },
+        {
+          "item_id": "compact-940-local-camera",
+          "status": "not_attempted",
+          "planned": 0,
+          "counts": {
+            "price_found": 0,
+            "found_no_price": 0,
+            "not_found": 0,
+            "blocked": 0,
+            "searched_uncertain": 0,
+            "not_attempted": 0
+          },
+          "results": []
+        },
+        {
+          "item_id": "lizardcam-940-wifi-package",
+          "status": "not_attempted",
+          "planned": 0,
+          "counts": {
+            "price_found": 0,
+            "found_no_price": 0,
+            "not_found": 0,
+            "blocked": 0,
+            "searched_uncertain": 0,
+            "not_attempted": 0
+          },
+          "results": []
+        },
+        {
+          "item_id": "esp32-microusb-cable-five",
+          "status": "price_found",
+          "planned": 1,
+          "counts": {
+            "price_found": 1,
+            "found_no_price": 0,
+            "not_found": 0,
+            "blocked": 0,
+            "searched_uncertain": 0,
+            "not_attempted": 0
+          },
+          "results": [
+            {
+              "task_id": "fixed-4",
+              "store": "Monoprice",
+              "outcome": "price_found",
+              "notes": "Accepted price observation"
+            }
+          ]
+        },
+        {
+          "item_id": "esp32-usb-power-five",
+          "status": "not_attempted",
+          "planned": 0,
+          "counts": {
+            "price_found": 0,
+            "found_no_price": 0,
+            "not_found": 0,
+            "blocked": 0,
+            "searched_uncertain": 0,
+            "not_attempted": 0
+          },
+          "results": []
+        },
+        {
+          "item_id": "esp32-usb-power-station",
+          "status": "not_attempted",
+          "planned": 0,
+          "counts": {
+            "price_found": 0,
+            "found_no_price": 0,
+            "not_found": 0,
+            "blocked": 0,
+            "searched_uncertain": 0,
+            "not_attempted": 0
+          },
+          "results": []
+        },
+        {
+          "item_id": "esp32-powered-data-hub",
+          "status": "price_found",
+          "planned": 1,
+          "counts": {
+            "price_found": 1,
+            "found_no_price": 0,
+            "not_found": 0,
+            "blocked": 0,
+            "searched_uncertain": 0,
+            "not_attempted": 0
+          },
+          "results": [
+            {
+              "task_id": "fixed-5",
+              "store": "Monoprice",
               "outcome": "price_found",
               "notes": "Accepted price observation"
             }
